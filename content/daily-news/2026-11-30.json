@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-30",
+  "title": "Addiction Daily Roundup",
+  "items": [
+    {
+      "headline": "UT San Antonio announces first-in-human trial of long-acting opioid blocker MCAM",
+      "outlet": "UT Health San Antonio",
+      "date": "Nov 30",
+      "summary": "UT Health San Antonio announced a first-in-human Phase 1 trial of methocinnamox (MCAM), a long-acting opioid receptor antagonist that blocked opioid effects for weeks after one dose in animal studies, versus about an hour for naloxone. The registered protocol (NCT07602335) is a placebo-controlled study of oral 3, 10, or 30 mg MCAM in about 24 healthy adults in Overland Park, Kansas; ClinicalTrials.gov still lists it as not yet recruiting. If that duration appears in humans, MCAM could complement naloxone and medications for opioid use disorder, but this trial only assesses safety, tolerability, and blood levels.",
+      "url": "https://news.uthscsa.edu/ut-san-antonio-health-science-center-launches-first-in-human-trial-of-drug-that-could-prevent-opioid-use-relapse-overdose/"
+    },
+    {
+      "headline": "Vermont's hub-and-spoke model linked to fewer opioid deaths after 2013",
+      "outlet": "International Journal of Drug Policy",
+      "date": "Nov 27",
+      "summary": "A University of Pittsburgh analysis found that Vermont's 2013 hub-and-spoke model, which linked specialty clinics with primary care to expand buprenorphine and methadone, was followed by 8.9 fewer opioid overdose deaths per 100,000 residents a year than in comparison states from 2013 through 2016. The 2017-2019 estimate was similar but not statistically significant, and the difference faded after 2019 even as medication use stayed higher; declines were concentrated among adults without a college degree. This is consistent with expanding agonist therapy reducing mortality, but a single-state study cannot isolate the model from other changes.",
+      "url": "https://doi.org/10.1016/j.drugpo.2026.105618"
+    },
+    {
+      "headline": "Louisiana says 68 hospitals have agreed to start buprenorphine in the ED",
+      "outlet": "The Advocate",
+      "date": "Nov 27",
+      "summary": "Louisiana health officials told The Advocate that 68 hospitals have agreed to implement the Louisiana Bridge Program, which starts buprenorphine in emergency departments, connects patients with a substance use navigator, and sends people home with naloxone and a follow-up appointment. Program leaders said that in the first quarter of operations, 328 patients were started on buprenorphine, 418 left with a prescription, and 512 spoke with a navigator. Modeled on California's Bridge program, it uses the ED visit to start medication for opioid use disorder and link people to ongoing care.",
+      "url": "https://www.theadvocate.com/baton_rouge/entertainment_life/louisiana_health/opioid-louisiana-bridge-program/article_4065882c-e16c-53d5-b8f6-2bdcadc13f3e.html"
+    },
+    {
+      "headline": "Denver committee to weigh nearly $2 million more in settlement contracts",
+      "outlet": "Denver Politics",
+      "date": "Nov 27",
+      "summary": "Two Denver opioid settlement contract increases totaling just under $2 million are on the City Council Health and Safety Committee's Dec 2 consent agenda and are not yet approved. One would add $1 million to a Colorado Health Network Access Point contract, to just over $4 million through 2028, for expanded access to medications for opioid use disorder; the other would add $973,654 to a Roads to Recovery jail-diversion contract, to about $2.63 million through 2027. The items show how one city is routing settlement dollars into medication access and diversion from the justice system.",
+      "url": "https://www.denverpolitics.org/on-my-block/denver-opioid-settlement-council-briefs-council-access-point-roads-to-recovery"
+    }
+  ]
+}
