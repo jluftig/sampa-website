@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-01",
+  "title": "Addiction Daily Roundup",
+  "items": [
+    {
+      "headline": "DEA finalizes special registration for telemedicine prescribing of controlled substances",
+      "outlet": "DEA / Federal Register",
+      "date": "Nov 30",
+      "summary": "DEA issued a final rule on Nov 30 creating special registrations that let qualified clinicians prescribe controlled substances by telemedicine without a prior in-person visit: one for Schedule III-V drugs and an advanced one for Schedule II-V drugs for certain specialists. The rule takes effect Jan 1, 2027, with current telemedicine prescribing authority continuing through Aug 15, 2027, and prescribers will generally need a DEA state telemedicine registration for each state where they treat patients. The final rule treats the separate buprenorphine telemedicine rule as a distinct pathway, so prescribers should check which one applies.",
+      "url": "https://www.federalregister.gov/public-inspection/2026-24421/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations"
+    },
+    {
+      "headline": "House passes Tyler's Law on fentanyl testing in emergency departments",
+      "outlet": "Sen. Jim Banks (press release)",
+      "date": "Nov 30",
+      "summary": "The House passed Tyler's Law on Nov 30; the Senate passed it unanimously in March and, per sponsor Senator Jim Banks, must give final approval before it goes to the President. The bill directs HHS to study how often emergency departments test for fentanyl in overdose patients, plus the costs, benefits, and risks, and then to issue guidance on whether routine testing should be implemented. As described by its sponsor, it calls for a study and guidance rather than a testing mandate, but that guidance could shape ED toxicology practice.",
+      "url": "https://www.banks.senate.gov/news/press-releases/banks-tylers-law-passes-the-house/"
+    },
+    {
+      "headline": "Pilot digital recovery program reached more Black ED patients, but few started MOUD in 30 days",
+      "outlet": "PLOS Digital Health",
+      "date": "Nov 30",
+      "summary": "In an ED-based navigation program (Project ASSERT, n=3,889), non-Hispanic Black patients had lower adjusted odds than non-Hispanic White patients of starting medications for opioid use disorder within 90 days (AOR 0.277). A 30-person pilot, RecoveryPad, which pairs recovery coaching, AI-assisted brief intervention, and telemedicine buprenorphine referral, enrolled a mostly non-Hispanic Black group (76.7% vs 20.8% in a comparison cohort), but 30-day initiation was 6.7% vs 15.0% (not statistically significant). Digital tools may reach patients that ED referral misses, but the authors say larger randomized trials are needed.",
+      "url": "https://doi.org/10.1371/journal.pdig.0001860"
+    },
+    {
+      "headline": "CDC reports San Francisco death from kratom-derived opioid MGM-15 in product labeled cat's claw",
+      "outlet": "CDC MMWR",
+      "date": "Nov 26",
+      "summary": "A CDC MMWR Notes from the Field report describes a September 2026 accidental death in San Francisco involving MGM-15, a semisynthetic kratom-derived opioid; blood concentration was 470 ng/mL, and MGM-15 was the predominant substance in the blister card of a product labeled cat's claw, with no cat's claw detected. The decedent likely took all four tablets within 24 hours, above the label's suggested maximum of two servings. Clinicians should ask about supplement use in unexplained overdoses, and the authors advise that people using these products carry naloxone.",
+      "url": "https://www.cdc.gov/mmwr/volumes/75/wr/mm7546a2.htm"
+    },
+    {
+      "headline": "MetroHealth and Cleveland EMS get $2.9 million to bring buprenorphine to paramedics in the field",
+      "outlet": "WKYC",
+      "date": "Nov 30",
+      "summary": "MetroHealth received a four-year, $2.9 million federal SAMHSA grant to work with Cleveland EMS on a countywide opioid overdose initiative. It will designate select emergency departments as Overdose Receiving Centers, create protocols for paramedics to use buprenorphine for overdose and opioid use disorder in the field, and double MetroHealth's substance use navigators from two to four; naloxone training and distribution begin in April 2027. The project reflects a growing push to start medication before the ED visit, when patients are more likely to accept treatment.",
+      "url": "https://www.wkyc.com/article/news/health/metrohealth-gets-2-9m-grant-cleveland-ems-partnership-opioid-overdose-prevention/95-11c95e38-003d-477d-be87-8d987bedfe3f"
+    }
+  ]
+}
