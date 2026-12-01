@@ -38,7 +38,7 @@ function privilegeTargets(sql, kind, signature) {
   return roles;
 }
 
-export function lockGaps(sql) {
+function lockGaps(sql) {
   const gaps = [];
   for (const [name, signature] of [['claim_member_import', CLAIM], ['handle_new_user', TRIGGER]]) {
     const revoked = privilegeTargets(sql, 'revoke', signature);

@@ -36,7 +36,7 @@ put confidential drafts there until there is an authenticated file route.
 | Annual survey | `member_survey_responses`: own row for the current Pacific year; admin or member-viewer can read |
 | favorites | Own rows; INSERT only for published posts |
 | comments / reactions | Public read on published; write `is_active_member()`; soft-delete rules; denormalized bylines |
-| member_import | SELECT admin or member-viewer; no client writes |
+| member_import | SELECT admin or member-viewer; no client writes. `claim_member_import(uuid, text)` EXECUTE is `service_role` only. `handle_new_user()` is trigger-only |
 | donations | SELECT own or staff viewers; **no** client writes — webhook only |
 | membership_invoice_requests | SELECT admin or member-viewer; **no** client writes — `create-invoice-request` service role only |
 
@@ -49,6 +49,16 @@ Bypass only when `auth.uid() IS NULL`
 system; not verified) and is not in that guard.
 
 **`api/stripe-webhook.js` (service role) is the ONLY writer of membership columns.**
+
+## Import claim
+
+`claim_member_import(uuid, text)` is SECURITY DEFINER with `search_path = public`. It copies one unclaimed `member_import` row onto the profile id it is given. When that row has `activate = true`, it sets `membership_tier`, `renews_on`, and `membership_status = 'active'`.
+
+`handle_new_user()` is the signup trigger on `auth.users`. It inserts the profile and calls `claim_member_import` with that new id and email. `auth.uid()` is null on that path. `src/`, `api/`, `scripts/`, and `mobile/` do not call either function. `/editor/members` reads `member_import` through the SELECT policy above.
+
+EXECUTE on `claim_member_import(uuid, text)` is revoked from `PUBLIC`, `anon`, and `authenticated`, and granted to `service_role`. EXECUTE on `handle_new_user()` is revoked from `PUBLIC`, `anon`, and `authenticated`. Revoking `PUBLIC` alone leaves the explicit `anon` and `authenticated` grants. The trigger still fires. The SQL editor runs as `postgres` and can still re-claim a row.
+
+Josh pastes `supabase/migrations/2026-12-01-lock-import-claim-rpc.sql` in the Supabase SQL editor. The same statements are in `supabase/schema.sql`.
 
 ## `/api` auth
 
