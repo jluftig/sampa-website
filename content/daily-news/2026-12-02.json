@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-02",
+  "title": "Addiction Daily Roundup",
+  "items": [
+    {
+      "headline": "Only 1 in 32 Medicaid-enrolled youths with OUD completes five key steps of care, JAMA Netw Open study finds",
+      "outlet": "AAP News",
+      "date": "Dec 1",
+      "summary": "A JAMA Network Open study (Hadland et al.) of 229,847 Medicaid-enrolled youths ages 13-25 with a new OUD diagnosis found 50.7% initiated treatment within 14 days, 15.2% received medications for OUD, and 3.1% (7,070) kept taking them for 180 days or more. Among those under 18 the share completing all five steps was 1.9%, and the authors noted that methadone and buprenorphine were nearly absent in that group. Medicaid programs and prescribers have a clear opening to expand pharmacotherapy and retention support for young patients.",
+      "url": "https://publications.aap.org/aapnews/news/36699/Medicaid-enrolled-youths-with-opioid-use-disorders"
+    },
+    {
+      "headline": "ASAM ties DEA telemedicine rule to push for methadone access bill in year-end package",
+      "outlet": "ASAM",
+      "date": "Dec 1",
+      "summary": "After DEA's Nov 30 final rule on special telemedicine registrations, ASAM's president said the rule shows virtual prescribing of controlled medications can be expanded responsibly. ASAM urged Congress to include the Modernizing Opioid Treatment Access Act 2.0 (bipartisan House and Senate bills) in any year-end package, which would let addiction specialist physicians prescribe methadone for OUD for pharmacy dispensing. Whether Congress acts this year will determine if methadone access beyond opioid treatment programs becomes a federal option.",
+      "url": "https://www.asam.org/publications-resources/the-asam-weekly/detail/2026/12/01/asam-statement-on-dea-special-registrations-for-telemedicine-final-rule"
+    },
+    {
+      "headline": "Burlington names site for Vermont's first overdose prevention center",
+      "outlet": "Vermont Public",
+      "date": "Dec 1",
+      "summary": "Mayor Emma Mulvaney-Stanak's administration plans to buy a former rental property in the Old North End and convert it into a supervised-use site with naloxone, drug testing, clean syringes, and links to treatment and medical care. Lawmakers approved the facility in 2024, overriding Governor Phil Scott's veto and authorizing just over $1 million in opioid settlement funds. The announcement settles the long-debated location question and moves Vermont closer to opening a state-authorized overdose prevention center.",
+      "url": "https://www.vermontpublic.org/local-news/2026-12-01/burlington-mayor-names-location-vermont-first-overdose-prevention-center"
+    },
+    {
+      "headline": "Maine weighs 2027 ban on concentrated kratom derivatives like 7-OH as detox clinicians report rising cases",
+      "outlet": "Portland Press Herald",
+      "date": "Dec 1",
+      "summary": "Maine has no legal restrictions on 7-OH and other concentrated kratom products and is one of 16 states that do not regulate it, per the Rockefeller Institute of Government. The Maine Public Health Association and Maine Medical Association are drafting a 2027 bill to bar synthetic kratom products while exempting whole-leaf kratom, and one Portland detox medical director estimated 25-30% of recent clients have used 7-OH. Standard urine drug screens can miss 7-OH, so clinicians should consider it when opioid-like withdrawal follows a negative screen.",
+      "url": "https://www.pressherald.com/2026/12/01/maine-considers-restricting-sales-of-concentrated-kratom-derivatives-like-7-oh/"
+    },
+    {
+      "headline": "Small pilot: video therapy with gift-card rewards eased negative mood in young adults with AUD",
+      "outlet": "Behavioral Healthcare Network",
+      "date": "Dec 1",
+      "summary": "In a University of Illinois Chicago single-arm pilot in Archives of Psychiatric Nursing, 20 young adults aged 18-24 completed a 12-week program combining video problem-solving therapy with contingency management. Negative emotion scores fell from 22.8 to 20.3 at three months, a statistically significant drop, while the small rise in positive emotion was not significant. With no comparison group and 7 of 27 enrollees dropping out, it cannot show the program works, but it supports testing remote contingency management for young adults.",
+      "url": "https://www.bhnet.org/89238/young-adults-with-alcohol-use-disorder-report-less-emotional-distress-after-behavioral-therapy/"
+    }
+  ]
+}
