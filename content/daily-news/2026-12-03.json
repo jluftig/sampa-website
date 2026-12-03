@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-03",
+  "title": "Addiction Daily Roundup",
+  "items": [
+    {
+      "headline": "Only 7.1% of young overdose survivors had a Medicaid-paid naloxone fill within 30 days",
+      "outlet": "Brown University School of Public Health",
+      "date": "Dec 2",
+      "summary": "A Brown and Mass General Brigham study of Medicaid records for 54,769 people ages 13 to 25 treated for opioid overdose from 2016 to 2024 found 7.1% had a Medicaid-paid naloxone fill within 30 days. Annual fills rose from 1.5% in 2016 to 9.9% in 2024 but were lower among Black young people and those in rural or more socially vulnerable areas. The study could not see naloxone given in emergency departments, but it suggests that handing naloxone to young overdose survivors before discharge is a missed opportunity for PAs and other clinicians.",
+      "url": "https://sph.brown.edu/news/2026-12-02/opioid-overdose-naloxone-prescriptions"
+    },
+    {
+      "headline": "New York adopts SUD outpatient rules requiring medication access and discharge plans that continue it",
+      "outlet": "New York OASAS",
+      "date": "Dec 2",
+      "summary": "New York's Office of Addiction Services and Supports adopted amended 14 NYCRR Part 822 on Dec 2, effective immediately. Outpatient programs must provide FDA-approved medications for substance use disorder, document education about medication and the patient's choice, set up a formal agreement with an opioid treatment program for full agonist access, and include in each discharge plan an appointment with a provider who can continue the medication. Written standards like these show how states are turning medication access from a recommendation into a program requirement.",
+      "url": "https://oasas.ny.gov/part-822-sud-outpatient"
+    },
+    {
+      "headline": "Louisiana adds cychlorphine and five related synthetic opioids to Schedule I by emergency rule",
+      "outlet": "Louisiana Department of Health",
+      "date": "Dec 2",
+      "summary": "The Louisiana Department of Health announced an emergency rule, effective Nov 23, placing six synthetic opioids of the orphine class in Schedule I. Cychlorphine was first identified by the North Louisiana Crime Lab in April, has been found in samples from eight parishes, and was involved in at least two deaths since December 2025. The department warns that routine drug screens and fentanyl test strips may miss these compounds and that multiple naloxone doses may be needed, so clinicians should not rely on negative fentanyl results to rule out an opioid exposure.",
+      "url": "https://ldh.la.gov/news/emergencyrule-cychlorphine-schedule1"
+    },
+    {
+      "headline": "Fentanyl Fatality Transparency Act would have CDC standardize how fentanyl deaths are reported",
+      "outlet": "The Washington Times",
+      "date": "Dec 2",
+      "summary": "Representative Mark Alford, a Missouri Republican, introduced the bill, also called Jimmy's Law, on Wednesday. It would direct the CDC to develop standardized data elements and reporting protocols for fentanyl and its analogues, including toxicology findings and the distinction between overdose and poisoning deaths. It designates no funding, and a Missouri coroner noted that toxicology tests cost $150 to $500, so better counting of fentanyl deaths may depend on how counties pay for testing.",
+      "url": "https://www.washingtontimes.com/news/2026/dec/2/new-bill-would-direct-cdc-standardize-fentanyl-death-reporting/"
+    },
+    {
+      "headline": "Study of 636 people in alcohol use disorder recovery finds five distinct recovery subgroups",
+      "outlet": "Scientific Reports",
+      "date": "Dec 2",
+      "summary": "Researchers analyzed data from 636 people who began recovery from alcohol use disorder within the past 10 years in the national Long-Term Study of Recovery and identified five subgroups: high functioning, low functioning, psychosocial impairment, moderate drinking, and pain/physical. The high-functioning group had the lowest drinking and the highest 3- and 12-month remission rates, while remission rates did not differ significantly among the other four groups despite different profiles. The findings support a multidimensional view of recovery and suggest that clinicians may need to look beyond drinking days to well-being, negative emotions, and pain.",
+      "url": "https://www.nature.com/articles/s41598-026-81810-5"
+    }
+  ]
+}
