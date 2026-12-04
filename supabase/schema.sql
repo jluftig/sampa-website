@@ -398,6 +398,20 @@ create trigger on_auth_user_created
   after insert on auth.users
   for each row execute function public.handle_new_user();
 
+-- Client roles must not call these. PUBLIC gets EXECUTE by default, and
+-- Supabase also grants anon and authenticated, which exposes claim_member_import
+-- through PostgREST. The signup trigger and the SQL editor still run it.
+-- service_role keeps EXECUTE for a server-side re-claim. See
+-- supabase/migrations/2026-12-01-lock-import-claim-rpc.sql.
+revoke execute on function public.claim_member_import(uuid, text) from public;
+revoke execute on function public.claim_member_import(uuid, text) from anon;
+revoke execute on function public.claim_member_import(uuid, text) from authenticated;
+grant execute on function public.claim_member_import(uuid, text) to service_role;
+
+revoke execute on function public.handle_new_user() from public;
+revoke execute on function public.handle_new_user() from anon;
+revoke execute on function public.handle_new_user() from authenticated;
+
 -- Audit trail for member-data governance: permission changes (written by the
 -- trigger below) and roster CSV exports (written by the members page).
 create table if not exists public.audit_log (
