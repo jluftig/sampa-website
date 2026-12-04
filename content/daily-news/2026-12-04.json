@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-04",
+  "title": "Addiction Daily Roundup",
+  "items": [
+    {
+      "headline": "Prescription opioid use among U.S. youths ages 12–25 has nearly halved since 2015–2016",
+      "outlet": "JAMA Pediatrics",
+      "date": "Nov 23",
+      "summary": "A JAMA Pediatrics cross-sectional study of 2023–2024 National Survey on Drug Use and Health data found that 14.8% of U.S. adolescents and young adults reported past-year prescription opioid use, down from 27.5% in 2015–2016 (13.0% of adolescents ages 12–17 and 16.2% of young adults ages 18–25). Among those with past-year use, 11.3% reported misuse without use disorder and 7.5% met criteria for opioid use disorder, with a higher prevalence of use disorder among adolescents than young adults; adolescents most often obtained prescription opioids through the health care system, while young adults more often got them from friends or relatives. The authors write that opioid use disorder and concurrent substance use remain concentrated in a smaller, higher-risk group, and they support targeted screening, harm reduction, and treatment alongside continued prescribing stewardship.",
+      "url": "https://jamanetwork.com/journals/jamapediatrics/fullarticle/2856954"
+    },
+    {
+      "headline": "Tonko and Miller introduce bill to bar prior authorization and dosage limits on one Medicaid MAT formulation",
+      "outlet": "Rep. Paul Tonko",
+      "date": "Dec 3",
+      "summary": "The bipartisan No Red Tape for Addiction Treatment Act would require state Medicaid programs to cover at least one formulation of medication-assisted treatment, including long-acting injectables, without prior authorization or dosage limits. It would also direct MACPAC to report to Congress on states' utilization management controls, such as dosing restrictions, age limits, and counseling or psychological screening requirements. For PAs and clinics, the bill targets administrative hurdles that can delay starting or continuing medication for opioid use disorder.",
+      "url": "https://tonko.house.gov/news/documentsingle.aspx?DocumentID=4686"
+    },
+    {
+      "headline": "Booker introduces SUPPORT Rx Act to fund pharmacy-based addiction care pilots",
+      "outlet": "Sen. Cory Booker",
+      "date": "Dec 3",
+      "summary": "The SUPPORT Rx Act would have HHS award grants for pharmacy-based addiction care demonstration programs, covering same-day medication services, pharmacist training, continuity fee payments to providers or clinics, tele-behavioral health and counseling space, and data-sharing technology. It would also require HHS to issue draft guidance on pharmacy-based addiction treatment. The release notes that nearly nine in 10 Americans live within five miles of a community pharmacy, which makes pharmacies a possible additional access point for buprenorphine.",
+      "url": "https://www.booker.senate.gov/news/press/booker-introduces-bill-to-combat-opioid-crisis-expand-access-to-addiction-care"
+    },
+    {
+      "headline": "Pew: only 16% of people who needed opioid use disorder medication received it",
+      "outlet": "Pew Charitable Trusts",
+      "date": "Dec 3",
+      "summary": "Pew reports that 4 million people in the United States had opioid use disorder in 2025 and that only 16% of those who needed medication for it received it. Drawing on a North Carolina report from the North Carolina Survivors Union, it describes patients and pharmacists citing inconsistent buprenorphine stock, delayed fills, stigma, and concern about DEA scrutiny, including pharmacies treating long prescriber-to-patient distances as a possible red flag. For clinicians who prescribe by telehealth, it shows that access can still break down at the pharmacy counter.",
+      "url": "https://www.pew.org/en/research-and-analysis/articles/2026/12/03/people-with-opioid-use-disorder-face-challenges-in-getting-treatment"
+    },
+    {
+      "headline": "SAMHSA and ONDCP convene White House roundtable on addiction education across health professions",
+      "outlet": "SAMHSA",
+      "date": "Dec 3",
+      "summary": "SAMHSA and the White House Office of National Drug Control Policy hosted education and practice leaders, state health boards, and early-career clinicians to discuss how addiction content is taught across health professions programs. The readout says substance use disorder education is not yet taught consistently, and the roundtable drew on SAMHSA's Core Curriculum Elements, which cover prevention, screening and assessment, treatment, pain management, and interprofessional practice. The effort could shape what future PAs and other clinicians learn about addiction before they enter practice.",
+      "url": "https://www.samhsa.gov/newsroom/readout/2026/samhsa-ondcp-host-meeting-strengthen-addiction-education"
+    }
+  ]
+}
