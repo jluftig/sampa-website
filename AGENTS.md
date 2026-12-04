@@ -39,7 +39,7 @@ Verification skills from pstack live in the same folder. `/create-verification-s
 
 - Issue tracker + labels: `docs/agents/issue-tracker.md`, `docs/agents/triage-labels.md`
 - Domain docs: `GLOSSARY.md`, `docs/agents/domain.md`
-- **SAMPA ship rules override the skills** (preview PR only, Website QA, Josh merges): `docs/agents/sampa-pipeline.md`
+- **SAMPA ship rules override the skills** (preview PR only, Website QA, Web Dev squash-merges a needs-josh PR only after Josh's yes for that PR, and a weekday daily-news tier-0 PR may auto-merge when QA and all CI are green): `docs/agents/sampa-pipeline.md`
 
 ## Reviewing files and localhost pages with human-review
 
