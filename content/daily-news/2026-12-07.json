@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-07",
+  "title": "Addiction Daily Roundup",
+  "items": [
+    {
+      "headline": "DEA issues temporary Schedule I orders for concentrated 7-OH and MGPI",
+      "outlet": "HHS",
+      "date": "Dec 5",
+      "summary": "HHS announced that DEA issued two temporary scheduling orders on Friday. One places 7-hydroxymitragynine (7-OH) and mitragynine pseudoindoxyl (MGPI) in Schedule I when a product exceeds 1 mg per gram or per milliliter, or contains less than 100 times as much mitragynine as 7-OH and MGPI combined. The second order keeps MGM-15 and MGM-16 in Schedule I, and HHS says the thresholds target concentrated products rather than kratom leaf, which FDA and HHS are still investigating.",
+      "url": "https://www.hhs.gov/press-room/doj-hhs-announce-temporary-schedule-i-controls-enhanced-7-oh-related-opioids.html"
+    },
+    {
+      "headline": "2023–2024 overdose decline reached every racial and ethnic group; Native rate still 86% above White",
+      "outlet": "JAMA Health Forum",
+      "date": "Dec 4",
+      "summary": "A Kiang et al. analysis of death certificate data from 1999 to 2024 found that the 2023–2024 drop was the only one of three declines to reach all five racial and ethnic groups, and fentanyl-involved deaths accounted for 97% of the net national decline. In 2024, the rate among American Indian or Alaska Native people was still 86% higher than among White people. The authors note that declines reaching all groups need not narrow disparities, and that sustaining them may require closing gaps in treatment access.",
+      "url": "https://jamanetwork.com/journals/jama-health-forum/fullarticle/2857292"
+    },
+    {
+      "headline": "VA study: switching long-term opioid patients to buprenorphine gave small pain gains at 12–18 months",
+      "outlet": "JAMA Network Open",
+      "date": "Dec 4",
+      "summary": "A target trial emulation of 3,746 veterans on long-term opioid therapy at increased risk of harm and without a recorded opioid use disorder compared continuing full agonists, tapering, and switching to buprenorphine. Versus continuation, pain scores improved by 0.54 points with a buprenorphine switch and 0.24 points with a taper at 12–18 months, with no significant difference at 6–12 months. The authors describe the improvements as small and not appreciable until 12 to 18 months after the indication of opioid risk.",
+      "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857336"
+    },
+    {
+      "headline": "MGB cohort links GLP-1 prescriptions to fewer ED visits and longer buprenorphine coverage in OUD",
+      "outlet": "Substance Use & Addiction Journal",
+      "date": "Dec 3",
+      "summary": "In a retrospective study of 546 adults with opioid use disorder on buprenorphine, the 273 prescribed a GLP-1 receptor agonist had a lower rate of emergency department visits (adjusted rate ratio 0.64) and inpatient admissions (0.53) over 180 days than matched controls. They also had more days of buprenorphine coverage (median 156 vs 141). The authors call for prospective studies to test causality, since this is observational data from one health system.",
+      "url": "https://doi.org/10.1177/29767342261503910"
+    },
+    {
+      "headline": "Medicare study: other for-profit behavioral health acquisitions raised spending 53%, private equity did not",
+      "outlet": "JAMA Health Forum",
+      "date": "Dec 4",
+      "summary": "A Thornburg et al. cohort study of Medicare fee-for-service claims compared 59 private equity-acquired and 34 other for-profit-acquired behavioral health facilities with 829 never-acquired facilities. Private equity acquisition was not associated with changes in spending, utilization, or quality, while acquisition by other for-profit firms was associated with a 53.3% rise in annual spending and a 31.5% rise in beneficiary volume. The authors say the differences may help policymakers anticipate which acquisitions are likely to increase service intensity.",
+      "url": "https://jamanetwork.com/journals/jama-health-forum/fullarticle/2857293"
+    }
+  ]
+}
