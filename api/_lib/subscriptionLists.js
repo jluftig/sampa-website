@@ -1,4 +1,4 @@
-import { EMERGING_PRACTICE_NAME } from '../../src/lib/emergingPractice.js';
+import { SAMPA_EMERGING_PRACTICE_NAME } from '../../src/lib/emergingPractice.js';
 
 // The only registry of public subscription lists. Ids and template ids
 // stay in Vercel env. Do not put numeric Brevo ids in this file.
@@ -24,7 +24,7 @@ export const subscriptionLists = [
   },
   {
     key: 'topic',
-    label: EMERGING_PRACTICE_NAME,
+    label: SAMPA_EMERGING_PRACTICE_NAME,
     listEnv: 'BREVO_LIST_TOPIC',
     templateEnv: 'BREVO_DOI_TEMPLATE_TOPIC',
     templateOptional: true,

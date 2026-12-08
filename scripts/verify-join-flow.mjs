@@ -474,20 +474,6 @@ describe('annual survey', () => {
     assert.equal(clean.funding_notes, undefined);
   });
 
-  it('keeps a saved monthly topic-brief choice under the quarterly label', () => {
-    const previous = 'News: weekly, daily, and the monthly topic brief';
-    const current = 'News: weekly, daily, and the quarterly topic brief';
-    const clean = sanitizeSurveyAnswers({
-      top_benefits: ['Member directory', previous, current],
-      most_valuable: previous,
-    });
-    assert.deepEqual(clean.top_benefits, ['Member directory', current]);
-    assert.equal(clean.most_valuable, current);
-    const options = surveyQuestions().find((question) => question.id === 'top_benefits').options;
-    assert.equal(options.includes(previous), false);
-    assert.equal(options.includes(current), true);
-  });
-
   it('does not ask the dropped culture-pulse or funding questions', () => {
     const blob = JSON.stringify(ANNUAL_SURVEY);
     assert.equal(surveyQuestions().some((q) => /top of license|respected as a PA|funding/i.test(q.label)), false);

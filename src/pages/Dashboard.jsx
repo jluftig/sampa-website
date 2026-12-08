@@ -15,7 +15,7 @@ import { apiPost } from '../lib/api';
 import { canViewPolicyWork } from '../lib/policyWorkAccess';
 import { formatDate } from '../lib/format';
 import { pacificCalendarYear } from '../lib/annualSurvey';
-import { EMERGING_PRACTICE_NAME } from '../lib/emergingPractice';
+import { SAMPA_EMERGING_PRACTICE_NAME } from '../lib/emergingPractice';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import DonateLink from '../components/DonateLink';
@@ -580,7 +580,7 @@ export default function Dashboard() {
                     Choose which SAMPA emails you get
                   </Link>
                   <span className="block text-xs text-text/40 mt-0.5">
-                    The SAMPA Weekly Newsletter, the SAMPA Daily News Roundup, and the {EMERGING_PRACTICE_NAME}.
+                    The SAMPA Weekly Newsletter, the SAMPA Daily News Roundup, and the {SAMPA_EMERGING_PRACTICE_NAME}.
                   </span>
                 </p>
 

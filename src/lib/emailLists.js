@@ -1,4 +1,4 @@
-import { EMERGING_PRACTICE_NAME } from './emergingPractice.js';
+import { SAMPA_EMERGING_PRACTICE_NAME } from './emergingPractice.js';
 
 export const EMAIL_LIST_DEFS = [
   {
@@ -18,7 +18,7 @@ export const EMAIL_LIST_DEFS = [
   },
   {
     key: 'weekly_topic',
-    name: EMERGING_PRACTICE_NAME,
+    name: SAMPA_EMERGING_PRACTICE_NAME,
     description: 'A quarterly look at an emerging addiction practice.',
     env: 'BREVO_LIST_TOPIC',
     fallback: null,

@@ -49,7 +49,7 @@ describe('topic roundup seed', () => {
 
     assert.deepEqual(warnings, []);
     assert.equal(page.status, 'issue');
-    assert.equal(EMERGING_PRACTICE_NAME, 'SAMPA Emerging Practice Quarterly');
+    assert.equal(EMERGING_PRACTICE_NAME, 'Quarterly Emerging Practice Review');
     assert.equal(seed.title, `${EMERGING_PRACTICE_NAME} No. 1 (Oct 2026)`);
     assert.equal(page.issue.title, seed.title);
     const storedMonthly = {

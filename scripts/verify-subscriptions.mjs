@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { EMERGING_PRACTICE_NAME } from '../src/lib/emergingPractice.js';
+import { EMERGING_PRACTICE_NAME, SAMPA_EMERGING_PRACTICE_NAME } from '../src/lib/emergingPractice.js';
 import { SUBSCRIPTION_CHOICES } from '../src/lib/subscriptionChoices.js';
 import { readFileSync } from 'node:fs';
 import { createHmac } from 'node:crypto';
@@ -171,7 +171,7 @@ test('unchecked lists email a signed link to the address and remove nothing', as
   assert.equal(url.origin + url.pathname, 'https://www.addictionpas.org/subscriptions');
   assert.ok(token.includes('.'));
   assert.match(mail.body.textContent, /Daily News Roundup/);
-  assert.match(mail.body.textContent, new RegExp(EMERGING_PRACTICE_NAME));
+  assert.match(mail.body.textContent, new RegExp(SAMPA_EMERGING_PRACTICE_NAME));
   assert.equal(mail.body.textContent.includes('Weekly Newsletter'), false);
   assert.equal(calls.some((call) => call.url.includes('/contacts/remove')), false);
 });
@@ -535,8 +535,9 @@ test('the subscriptions page names the three lists and the removal warning', () 
   assert.match(page, /SUBSCRIPTION_CHOICES/);
   assert.match(choices, /SAMPA Daily News Roundup/);
   assert.match(choices, /SAMPA Weekly Newsletter/);
-  assert.equal(SUBSCRIPTION_CHOICES.find((choice) => choice.key === 'topic').label, EMERGING_PRACTICE_NAME);
-  assert.equal(EMERGING_PRACTICE_NAME, 'SAMPA Emerging Practice Quarterly');
+  assert.equal(SUBSCRIPTION_CHOICES.find((choice) => choice.key === 'topic').label, SAMPA_EMERGING_PRACTICE_NAME);
+  assert.equal(SAMPA_EMERGING_PRACTICE_NAME, `SAMPA ${EMERGING_PRACTICE_NAME}`);
+  assert.equal(EMERGING_PRACTICE_NAME, 'Quarterly Emerging Practice Review');
   const app = readFileSync(new URL('../src/lib/routeManifest.js', import.meta.url), 'utf8');
   const route = app.indexOf("path: '/subscriptions'");
   const catchAll = app.indexOf("path: '*'");

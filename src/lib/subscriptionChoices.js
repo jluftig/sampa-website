@@ -1,9 +1,9 @@
-import { EMERGING_PRACTICE_NAME } from './emergingPractice.js';
+import { SAMPA_EMERGING_PRACTICE_NAME } from './emergingPractice.js';
 
 export const SUBSCRIPTION_CHOICES = [
   { key: 'daily', label: 'SAMPA Daily News Roundup' },
   { key: 'weekly', label: 'SAMPA Weekly Newsletter' },
-  { key: 'topic', label: EMERGING_PRACTICE_NAME },
+  { key: 'topic', label: SAMPA_EMERGING_PRACTICE_NAME },
 ];
 
 export function signupPreset(pathname) {
