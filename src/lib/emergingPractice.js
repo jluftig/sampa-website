@@ -5,7 +5,7 @@ export const EMERGING_PRACTICE_NAME = 'Quarterly Emerging Practice Review';
 export const SAMPA_EMERGING_PRACTICE_NAME = `SAMPA ${EMERGING_PRACTICE_NAME}`;
 
 export const EMERGING_PRACTICE_ISSUE_DESCRIPTION =
-  `This issue of ${EMERGING_PRACTICE_NAME}: a new outpatient case series, a systematic review, inpatient approaches and a cautionary case on moving people from methadone to long-acting injectable bup.`;
+  `This issue of the ${EMERGING_PRACTICE_NAME}: a new outpatient case series, a systematic review, inpatient approaches and a cautionary case on moving people from methadone to long-acting injectable bup.`;
 
 const STORED_PRODUCT_NAME = /SAMPA Emerging Practices? (?:Monthly|Quarterly)/g;
 

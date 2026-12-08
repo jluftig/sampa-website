@@ -242,7 +242,7 @@ describe('topic routes stay out of the daily catalog', () => {
       assert.equal(res.status, 200);
       const html = await res.text();
       assert.equal(html.includes(`<title>${seed.title}</title>`), true);
-      assert.equal(html.includes(`This issue of ${EMERGING_PRACTICE_NAME}:`), true);
+      assert.equal(html.includes(`This issue of the ${EMERGING_PRACTICE_NAME}:`), true);
       assert.equal(html.includes('name="robots" content="noindex"'), false);
       assert.equal(html.includes(`property="og:title" content="${EMERGING_PRACTICE_NAME} No. 1 (Oct 2026)"`), true);
       assert.equal(html.includes(`name="twitter:title" content="${EMERGING_PRACTICE_NAME} No. 1 (Oct 2026)"`), true);
