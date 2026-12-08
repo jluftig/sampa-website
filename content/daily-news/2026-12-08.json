@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-08",
+  "title": "Addiction Daily Roundup",
+  "items": [
+    {
+      "headline": "Washington settlement would expand opioid medication to all state prisoners who need it by 2031",
+      "outlet": "The Seattle Times",
+      "date": "Dec 7",
+      "summary": "A proposed consent decree filed Monday in federal court would require the Washington State Department of Corrections to provide methadone, buprenorphine, and naltrexone to all state prisoners with opioid use disorder by 2031, if a judge approves it. The department's figures this month show only 926 of 3,919 people who needed those medications were receiving them, under a rationing policy that mostly limits them to people near release. A court-enforceable expansion across a statewide prison system could reduce forced withdrawal and overdose risk during incarceration and after release.",
+      "url": "https://www.seattletimes.com/seattle-news/law-justice/new-agreement-could-mandate-care-for-wa-prisoners-addicted-to-opioids/"
+    },
+    {
+      "headline": "ONDCP warns misleading kratom labels may hide synthetic opioids and undeclared ingredients",
+      "outlet": "White House ONDCP",
+      "date": "Dec 7",
+      "summary": "The White House Office of National Drug Control Policy released a Drug Threat Notice warning that some products marketed as kratom may have false or misleading labels that fail to disclose controlled substances such as enhanced and synthetically derived kratom alkaloids. ONDCP said kratom or its metabolites were detected in at least 6,300 overdose deaths from 2020 to 2025, and more than 1.9 million Americans reported past-year kratom use in 2025. The notice gives EMS, clinicians, and the public guidance for emergencies after using a product sold as kratom.",
+      "url": "https://www.whitehouse.gov/releases/2026/12/ondcp-releases-drug-threat-notice-on-public-health-dangers-of-false-or-misleading-labels-on-kratom-products/"
+    },
+    {
+      "headline": "Canadian guidance recommends long-acting injectable bup first for people at high overdose risk",
+      "outlet": "Canadian Centre of Recovery Excellence",
+      "date": "Dec 7",
+      "summary": "The Canadian Centre of Recovery Excellence recommended long-acting injectable buprenorphine as the first-choice treatment for people who continue to use fentanyl and are at high risk of overdose, including people with opioid use disorder in correctional settings. Its new guidance sets a treatment hierarchy that also includes sublingual buprenorphine and methadone or slow-release oral morphine, and cites 10 correctional studies involving 819 people that reported no diversion, overdoses, or deaths associated with the injectable. The guidance is aimed at using health care and custody contacts to prevent overdoses, not only to reverse them.",
+      "url": "https://recoveryexcellence.org/core-recommends-new-guidelines-to-better-protect-people-at-serious-risk-of-overdose/"
+    },
+    {
+      "headline": "Geneva hospital will pilot supervised cocaine for severe crack addiction in 2027",
+      "outlet": "News-Medical",
+      "date": "Dec 7",
+      "summary": "Geneva University Hospital said it will launch CoGeBe in early 2027, a one-year pilot offering medically supervised pharmaceutical-grade cocaine, inhaled through an electronic vaporizer, to 10 to 20 people with severe crack addiction not helped by conventional treatment. Doses are capped at 50 mg per inhalation and given up to three times a day, on-site only, alongside psychiatric, social, and peer support. Apart from a brief Zurich trial in 1994, the hospital describes it as the first program of its kind.",
+      "url": "https://www.news-medical.net/news/20261207/Geneva-hospital-to-test-supervised-cocaine-for-severe-crack-addiction.aspx"
+    },
+    {
+      "headline": "Swedish study links stronger local prevention to modest drops in alcohol-related harm",
+      "outlet": "Karolinska Institutet",
+      "date": "Dec 8",
+      "summary": "A Karolinska Institutet study in BMC Public Health followed 196 Swedish municipalities from 2011 to 2021 and found that higher levels of local alcohol, drug, and tobacco prevention were associated with modest reductions in alcohol-related harm. In municipalities with lower socioeconomic status, a 10% increase in prevention intensity was associated with 1.6% fewer alcohol intoxication cases and 1.9% fewer drunk-driving offences, while drug- and tobacco-related harm showed no consistent associations. The findings suggest sustained local prevention can modestly reduce alcohol-related harm, especially in lower-income communities.",
+      "url": "https://news.ki.se/local-prevention-efforts-linked-to-less-alcohol-related-harm"
+    }
+  ]
+}
