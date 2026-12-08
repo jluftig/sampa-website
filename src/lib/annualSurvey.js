@@ -16,14 +16,25 @@ export function surveyIsOpen(year, now = new Date()) {
   return Number(year) === pacificCalendarYear(now);
 }
 
+const NEWS_BENEFIT = 'News: weekly, daily, and the quarterly topic brief';
+
 const BENEFITS = [
   'Member directory',
   'Advocacy for patient access and MOUD',
   'Education and the Addiction Medicine CAQ',
   'A community of addiction-medicine PAs',
   'Student and pre-PA pathways',
-  'News: weekly, daily, and the quarterly topic brief',
+  NEWS_BENEFIT,
 ];
+
+// 2026 answers already saved the previous sentence. Map it so a reload does not drop the choice.
+const OPTION_ALIASES = {
+  'News: weekly, daily, and the monthly topic brief': NEWS_BENEFIT,
+};
+
+function canonicalOption(value) {
+  return OPTION_ALIASES[value] || value;
+}
 
 const EDUCATION_TOPICS = [
   'MOUD and alcohol medications',
@@ -237,10 +248,11 @@ export function sanitizeSurveyAnswers(raw, survey = ANNUAL_SURVEY) {
     } else if (question.type === 'yesno') {
       clean[question.id] = value === true || value === false ? value : null;
     } else if (question.type === 'single') {
-      clean[question.id] = question.options.includes(value) ? value : null;
+      const option = canonicalOption(value);
+      clean[question.id] = question.options.includes(option) ? option : null;
     } else {
       const picked = Array.isArray(value)
-        ? value.filter((item) => question.options.includes(item))
+        ? value.map(canonicalOption).filter((item) => question.options.includes(item))
         : [];
       const unique = [];
       for (const item of picked) {
