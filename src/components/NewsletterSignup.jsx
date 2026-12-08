@@ -2,6 +2,7 @@ import React, { useId, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Mail } from 'lucide-react';
 import { apiPost } from '../lib/api';
+import { SAMPA_EMERGING_PRACTICE_NAME } from '../lib/emergingPractice';
 import { SUBSCRIPTION_CHOICES, checkedOnly, selectedLists } from '../lib/subscriptionChoices';
 
 const NAMES = Object.fromEntries(SUBSCRIPTION_CHOICES.map((choice) => [choice.key, choice.label]));
@@ -120,7 +121,7 @@ export default function NewsletterSignup({ variant = 'banner', preset = 'weekly'
                 Choose your SAMPA emails
               </h2>
               <p className="text-white/85 text-base md:text-lg leading-relaxed mb-3">
-                Pick the SAMPA Weekly Newsletter, the SAMPA Daily News Roundup, the SAMPA Emerging Practice Monthly, or any combination.
+                Pick the SAMPA Weekly Newsletter, the SAMPA Daily News Roundup, the {SAMPA_EMERGING_PRACTICE_NAME}, or any combination.
                 No membership required.
               </p>
               <p className="text-white/60 text-sm italic leading-relaxed">

@@ -3,6 +3,7 @@ import { Link, useLocation } from 'react-router-dom';
 import { Instagram, Facebook } from 'lucide-react';
 import DonateLink from './DonateLink';
 import NewsletterSignup from './NewsletterSignup';
+import { EMERGING_PRACTICE_NAME } from '../lib/emergingPractice';
 import { signupPreset } from '../lib/subscriptionChoices';
 import MemberLoginLink from './MemberLoginLink';
 
@@ -68,7 +69,7 @@ export default function Footer() {
           <div className="flex flex-wrap justify-center md:justify-end items-center gap-x-8 gap-y-3 text-sm font-medium text-white/60">
             <Link to="/about" className="hover:text-white transition-colors">About</Link>
             <Link to="/news" className="hover:text-white transition-colors">News</Link>
-            <Link to="/news/topic" className="hover:text-white transition-colors">SAMPA Emerging Practice Monthly</Link>
+            <Link to="/news/topic" className="hover:text-white transition-colors">{EMERGING_PRACTICE_NAME}</Link>
             <Link to="/subscriptions" className="hover:text-white transition-colors">Manage subscriptions</Link>
             <Link to="/policy" className="hover:text-white transition-colors">Policy</Link>
             <Link to="/resources" className="hover:text-white transition-colors">Resources</Link>

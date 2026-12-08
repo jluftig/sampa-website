@@ -9,6 +9,7 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { dailyNewsTitle } from '../src/lib/dailyNewsArchive.js';
 import { collectRoundups, roundupFromEntry } from '../src/lib/dailyNewsLoad.js';
+import { EMERGING_PRACTICE_ISSUE_DESCRIPTION, EMERGING_PRACTICE_NAME } from '../src/lib/emergingPractice.js';
 import { featureSharePreview, publishedFeature } from '../src/lib/newsFeatures.js';
 
 const SOCIAL_BOT = /facebookexternalhit|Facebot|Twitterbot|LinkedInBot|Slackbot|Slack-ImgProxy|TelegramBot|WhatsApp|Discordbot|Pinterestbot|redditbot|SkypeUriPreview|vkShare/i;
@@ -55,7 +56,7 @@ function featureBodyPayload(feature) {
 import { topicPage } from '../src/lib/topicRoundup.js';
 
 const DAILY_DESCRIPTION = 'Five short addiction-medicine items, published each weekday by SAMPA.';
-const TOPIC_DESCRIPTION = 'This issue of SAMPA Emerging Practice Monthly: a new outpatient case series, a systematic review, inpatient approaches and a cautionary case on moving people from methadone to long-acting injectable bup.';
+const TOPIC_DESCRIPTION = EMERGING_PRACTICE_ISSUE_DESCRIPTION;
 
 const esc = (s = '') =>
   String(s).replace(/[&<>"']/g, (c) => ({
@@ -150,7 +151,7 @@ export function topicSharePreview(modules, date) {
   if (page.status === 'not-found') return null;
   if (page.status === 'empty') {
     return {
-      title: 'SAMPA Emerging Practice Monthly',
+      title: EMERGING_PRACTICE_NAME,
       description: TOPIC_DESCRIPTION,
       path: '/news/topic',
       robots: 'noindex',

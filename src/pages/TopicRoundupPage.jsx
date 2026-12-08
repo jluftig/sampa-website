@@ -4,10 +4,11 @@ import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import { usePageMeta } from '../components/useDailyMeta';
 import { topicPage } from '../lib/topicRoundup';
+import { EMERGING_PRACTICE_ISSUE_DESCRIPTION, EMERGING_PRACTICE_NAME } from '../lib/emergingPractice';
 import NotFound from './NotFound';
 import NewsletterSignup from '../components/NewsletterSignup';
 
-const DESCRIPTION = 'This issue of SAMPA Emerging Practice Monthly: a new outpatient case series, a systematic review, inpatient approaches and a cautionary case on moving people from methadone to long-acting injectable bup.';
+const DESCRIPTION = EMERGING_PRACTICE_ISSUE_DESCRIPTION;
 const SOURCE_LINK = 'text-primary-text font-semibold underline underline-offset-2';
 
 function readingGroups(entries) {
@@ -29,7 +30,7 @@ function SourceCard({ item, index }) {
       : 'border-b border-primary/10 pb-6 mb-6'}
     >
       {centerpiece ? (
-        <p className="text-xs font-bold tracking-widest uppercase text-accent mb-2">This month’s centerpiece</p>
+        <p className="text-xs font-bold tracking-widest uppercase text-accent mb-2">This quarter’s centerpiece</p>
       ) : null}
       <p className="text-xs font-bold tracking-wide uppercase text-text/40 mb-2">
         {`${index + 1} · ${item.outlet} · ${item.date}`}
@@ -57,7 +58,7 @@ export function TopicRoundupPage({ date, modules }) {
   if (page.status === 'not-found') {
     robots = 'noindex';
   } else if (page.status === 'empty') {
-    title = 'SAMPA Emerging Practice Monthly';
+    title = EMERGING_PRACTICE_NAME;
     path = '/news/topic';
   } else if (issue) {
     title = issue.title;
@@ -163,9 +164,9 @@ export function TopicRoundupPage({ date, modules }) {
         ) : (
           <>
             <h1 className="text-4xl md:text-5xl font-drama font-bold mb-4">
-              SAMPA Emerging Practice Monthly
+              {EMERGING_PRACTICE_NAME}
             </h1>
-            <p className="text-lg text-text/70">The first SAMPA Emerging Practice Monthly is on the way.</p>
+            <p className="text-lg text-text/70">The first {EMERGING_PRACTICE_NAME} is on the way.</p>
           </>
         )}
 

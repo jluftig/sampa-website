@@ -5,8 +5,10 @@ import { renderToStaticMarkup } from 'react-dom/server';
 import { MemoryRouter } from 'react-router-dom';
 import { readFileSync, readdirSync } from 'node:fs';
 import { AuthContext } from '../src/lib/authState.js';
+import { EMERGING_PRACTICE_NAME } from '../src/lib/emergingPractice.js';
 import { topicPage } from '../src/lib/topicRoundup.js';
 import { TopicRoundupPage } from '../src/pages/TopicRoundupPage.jsx';
+import Footer from '../src/components/Footer.jsx';
 import { GET as shareGet, topicSharePreview } from '../api/share.js';
 
 const seedPath = '/content/topic-roundup/2026-10-19.json';
@@ -15,22 +17,23 @@ const seed = JSON.parse(readFileSync(new URL(`..${seedPath}`, import.meta.url), 
 const tremontiLead = 'Tremonti et al. Patient Experience of Withdrawal During Methadone\u2013Buprenorphine Transfer: A Prospective Cohort Study (2026). ';
 const aboudLead = 'Aboud and Albert. Buprenorphine initiation in fentanyl use (2026). ';
 
-function renderTopic(date, modules) {
-  const auth = {
-    loading: false,
-    user: null,
-    profile: null,
-    signOut() {},
-  };
+const auth = {
+  loading: false,
+  user: null,
+  profile: null,
+  signOut() {},
+};
+
+function renderAt(node, path = '/') {
   return renderToStaticMarkup(createElement(
     MemoryRouter,
-    null,
-    createElement(
-      AuthContext.Provider,
-      { value: auth },
-      createElement(TopicRoundupPage, { date, modules }),
-    ),
+    { initialEntries: [path] },
+    createElement(AuthContext.Provider, { value: auth }, node),
   ));
+}
+
+function renderTopic(date, modules) {
+  return renderAt(createElement(TopicRoundupPage, { date, modules }));
 }
 
 function source(path) {
@@ -46,7 +49,21 @@ describe('topic roundup seed', () => {
 
     assert.deepEqual(warnings, []);
     assert.equal(page.status, 'issue');
-    assert.equal(seed.title, 'SAMPA Emerging Practice Monthly No. 1 (Oct 2026)');
+    assert.equal(EMERGING_PRACTICE_NAME, 'Quarterly Emerging Practice Review');
+    assert.equal(seed.title, `${EMERGING_PRACTICE_NAME} No. 1 (Oct 2026)`);
+    assert.equal(page.issue.title, seed.title);
+    const storedMonthly = {
+      ...seed,
+      title: 'SAMPA Emerging Practice Monthly No. 1 (Oct 2026)',
+      kicker: 'SAMPA Emerging Practice Monthly · No. 1 · Oct 2026',
+      summary: 'Welcome to the first SAMPA Emerging Practice Monthly: recent research.',
+    };
+    const renamed = topicPage('2026-10-19', { [seedPath]: storedMonthly });
+    assert.equal(renamed.issue.title, `${EMERGING_PRACTICE_NAME} No. 1 (Oct 2026)`);
+    assert.equal(renamed.issue.kicker, `${EMERGING_PRACTICE_NAME} · No. 1 · Oct 2026`);
+    assert.equal(renamed.issue.summary.includes(EMERGING_PRACTICE_NAME), true);
+    assert.equal(renamed.issue.summary.includes('Monthly'), false);
+    assert.equal(renamed.issue.items[0].headline.includes('monthly injection'), true);
     assert.equal(seed.title.includes('Weekly Topic Roundup'), false);
     assert.equal(page.issue.date, '2026-10-19');
     assert.equal(page.issue.weekday, 'Monday, October 19, 2026');
@@ -108,7 +125,7 @@ describe('topic roundup seed', () => {
       assert.ok(markup.includes(entry.title));
       assert.ok(markup.includes(entry.url));
     }
-    assert.match(markup, /This month’s centerpiece/);
+    assert.match(markup, /This quarter’s centerpiece/);
     assert.match(markup, /Long-acting injectable bup for people transferring from methadone/);
     assert.match(markup, /Direct-to-inject background \(not methadone switches\)/);
     assert.match(markup, /Read the source/);
@@ -153,8 +170,8 @@ describe('skipped and missing issues', () => {
     assert.deepEqual(topicPage(undefined, {}, (message) => warnings.push(message)), { status: 'empty' });
     assert.deepEqual(warnings, []);
     const markup = renderTopic(undefined, {});
-    assert.match(markup, /<h1[^>]*>\s*SAMPA Emerging Practice Monthly\s*<\/h1>/);
-    assert.match(markup, /The first SAMPA Emerging Practice Monthly is on the way\./);
+    assert.match(markup, new RegExp(`<h1[^>]*>\\s*${EMERGING_PRACTICE_NAME}\\s*</h1>`));
+    assert.match(markup, new RegExp(`The first ${EMERGING_PRACTICE_NAME} is on the way\\.`));
     assert.equal(markup.includes('Draft - pending clinical review'), false);
   });
 
@@ -180,14 +197,17 @@ describe('topic routes stay out of the daily catalog', () => {
     assert.ok(topic < slug);
     assert.ok(dated < slug);
     assert.match(news, /to="\/news\/topic"/);
-    assert.match(news, /SAMPA Emerging Practice Monthly →/);
+    assert.match(news, /\{EMERGING_PRACTICE_NAME\} →/);
     assert.match(news, /to="\/subscriptions"/);
     assert.match(news, /Manage subscriptions/);
     const footer = source('src/components/Footer.jsx');
     assert.match(footer, /to="\/news\/topic"/);
-    assert.match(footer, /SAMPA Emerging Practice Monthly/);
+    assert.match(footer, /EMERGING_PRACTICE_NAME/);
     assert.match(footer, /to="\/subscriptions"/);
     assert.match(footer, /Manage subscriptions/);
+    const footerMarkup = renderAt(createElement(Footer), '/');
+    assert.equal(footerMarkup.includes('href="/news/topic"'), true);
+    assert.equal(footerMarkup.includes(EMERGING_PRACTICE_NAME), true);
     const page = source('src/pages/TopicRoundupPage.jsx');
     assert.match(page, /path = `\/news\/topic\/\$\{issue\.date\}`;/);
     assert.equal(/dated \?[^\n]*\/news\/topic/.test(page), false);
@@ -222,10 +242,10 @@ describe('topic routes stay out of the daily catalog', () => {
       assert.equal(res.status, 200);
       const html = await res.text();
       assert.equal(html.includes(`<title>${seed.title}</title>`), true);
-      assert.equal(html.includes('This issue of SAMPA Emerging Practice Monthly:'), true);
+      assert.equal(html.includes(`This issue of the ${EMERGING_PRACTICE_NAME}:`), true);
       assert.equal(html.includes('name="robots" content="noindex"'), false);
-      assert.match(html, /property="og:title" content="SAMPA Emerging Practice Monthly No\. 1 \(Oct 2026\)"/);
-      assert.match(html, /name="twitter:title" content="SAMPA Emerging Practice Monthly No\. 1 \(Oct 2026\)"/);
+      assert.equal(html.includes(`property="og:title" content="${EMERGING_PRACTICE_NAME} No. 1 (Oct 2026)"`), true);
+      assert.equal(html.includes(`name="twitter:title" content="${EMERGING_PRACTICE_NAME} No. 1 (Oct 2026)"`), true);
       assert.equal(
         html.includes('rel="canonical" href="https://www.addictionpas.org/news/topic/2026-10-19"'),
         true,

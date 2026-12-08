@@ -12,7 +12,7 @@
 > the end of a work session; humans should too. Use absolute dates, never "last week".
 > Delete items instead of letting stale ones pile up — git history remembers.
 
-**Last updated:** 2026-12-01 (T87 is In Progress. The import-claim functions are locked in a draft PR. Josh pastes the migration. T86 stays In Progress. T61 stays until Josh pastes the join-flow SQL.)
+**Last updated:** 2026-12-08 (T88 is In Progress. Quiet rename of the topic news section to Quarterly Emerging Practice Review. Route stays `/news/topic`. T87, T86, and T61 stay In Progress.)
 
 **Doc roles (one board — not three sources of truth):**
 
@@ -65,6 +65,7 @@ Parked claims — **not** Todo. Claim only when reactivation criteria in Notes a
 
 | ID | Task | Owner | Started | Notes |
 |----|------|-------|---------|-------|
+| T88 | Quarterly Emerging Practice Review | cursor | 2026-12-08 | Quiet rename of the topic news section to Quarterly Emerging Practice Review. Subscription labels say SAMPA Quarterly Emerging Practice Review. Route stays `/news/topic`. Preference keys, Brevo list ids, and `BREVO_LIST_TOPIC` stay. |
 | T87 | Lock import-claim RPC | cursor | 2026-12-01 | `claim_member_import(uuid, text)` and `handle_new_user()` are executable by `anon` and `authenticated`. Draft PR adds `supabase/migrations/2026-12-01-lock-import-claim-rpc.sql`. Josh pastes that file in the Supabase SQL editor. Not applied to production. |
 | T86 | Merge-lane check | cursor | 2026-11-27 | Classifies each pull request from its file list. `tier-0` is one daily JSON, with or without `public/sitemap.xml`, or `docs/STATUS.md` only. A `daily-news/` branch outside that daily set fails the check. See `docs/merge-lanes.md`. |
 | T61 | Join / renew flow and 2026 member survey | cursor | 2026-11-01 | **Merged PR #162** (`6c58cc4`) to production. Deploy `dpl_F18sx2d1nDLvBqvdRYdhDWzMgacc` is READY on www.addictionpas.org. SQL `supabase/migrations/2026-11-01-join-flow-profile.sql` is **not** applied yet. `career_stage` and `member_survey_responses` are still missing in production. Josh pastes that file in the Supabase SQL Editor. |
@@ -320,7 +321,7 @@ Push/device_tokens SQL was applied for mobile push (2026-07-15).
   triggered from Stripe webhook on new active membership and renewal. Same brand
   system as Weekly #01. Content: mission, live programs, member how-to, building
   next, CTAs. Draft+test; Josh approves before live triggers.
-- [ ] **Member ↔ Brevo sync** — in progress as **T71** (`/dashboard/emails`). SAMPA Weekly Newsletter, SAMPA Daily News Roundup, and SAMPA Emerging Practice Monthly. `newsletter_opt_in` still mirrors the weekly list so a renewal does not re-add someone who turned that list off.
+- [ ] **Member ↔ Brevo sync** — in progress as **T71** (`/dashboard/emails`). SAMPA Weekly Newsletter, SAMPA Daily News Roundup, and SAMPA Quarterly Emerging Practice Review. `newsletter_opt_in` still mirrors the weekly list so a renewal does not re-add someone who turned that list off.
 - [ ] **Weekly News email automation** — draft from published posts; human approves;
   schedule after approve (not autopilot until policy changes).
 

@@ -3,6 +3,7 @@ import { Link, useSearchParams } from 'react-router-dom';
 import { MailCheck } from 'lucide-react';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
+import { SAMPA_EMERGING_PRACTICE_NAME } from '../lib/emergingPractice';
 
 // Landing page after Brevo DOI confirmation click (redirectionUrl).
 export default function NewsletterConfirmed() {
@@ -21,7 +22,7 @@ export default function NewsletterConfirmed() {
     },
     weekly,
     topic: {
-      message: 'You’re subscribed to the SAMPA Emerging Practice Monthly, a monthly look at an emerging addiction practice. No membership required.',
+      message: `You’re subscribed to the ${SAMPA_EMERGING_PRACTICE_NAME}, a quarterly look at an emerging addiction practice. No membership required.`,
       to: '/news',
       label: 'Read the news',
     },

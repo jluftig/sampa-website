@@ -12,6 +12,7 @@ import RoundupCard from '../components/RoundupCard';
 import NewsFeatureCard from '../components/NewsFeatureCard';
 import NewsletterSignup from '../components/NewsletterSignup';
 import SearchBox from '../components/SearchBox';
+import { EMERGING_PRACTICE_NAME } from '../lib/emergingPractice';
 
 // /news is the single news feed: feature articles (once their publish day
 // arrives), the weekday roundups (content/daily-news), and earlier posts
@@ -73,7 +74,7 @@ export default function News() {
               Browse by keyword →
             </Link>
             <Link to="/news/topic" className="text-primary-text font-semibold hover:underline">
-              SAMPA Emerging Practice Monthly →
+              {EMERGING_PRACTICE_NAME} →
             </Link>
             <Link to="/subscriptions" className="text-primary-text font-semibold hover:underline">
               Manage subscriptions

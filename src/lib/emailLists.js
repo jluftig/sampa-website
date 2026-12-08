@@ -1,3 +1,5 @@
+import { SAMPA_EMERGING_PRACTICE_NAME } from './emergingPractice.js';
+
 export const EMAIL_LIST_DEFS = [
   {
     key: 'updates',
@@ -16,8 +18,8 @@ export const EMAIL_LIST_DEFS = [
   },
   {
     key: 'weekly_topic',
-    name: 'SAMPA Emerging Practice Monthly',
-    description: 'A monthly look at an emerging addiction practice.',
+    name: SAMPA_EMERGING_PRACTICE_NAME,
+    description: 'A quarterly look at an emerging addiction practice.',
     env: 'BREVO_LIST_TOPIC',
     fallback: null,
   },
