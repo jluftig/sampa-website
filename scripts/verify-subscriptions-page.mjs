@@ -49,7 +49,7 @@ test('the subscriptions page offers three lists and warns that unchecked lists a
   assert.equal(/unchecked lists are removed/.test(markup), false);
   assert.match(markup, /<label[^>]*>[\s\S]*Daily News Roundup[\s\S]*<\/label>/);
   assert.match(markup, /<label[^>]*>[\s\S]*Weekly Newsletter[\s\S]*<\/label>/);
-  assert.match(markup, /<label[^>]*>[\s\S]*SAMPA Emerging Practice Monthly[\s\S]*<\/label>/);
+  assert.match(markup, /<label[^>]*>[\s\S]*SAMPA Emerging Practice Quarterly[\s\S]*<\/label>/);
   const boxes = markup.match(/<input[^>]*type="checkbox"[^>]*>/g) || [];
   assert.equal(boxes.length, 3);
   assert.equal(boxes.some((tag) => /\schecked(?:=|\s|>)/.test(tag)), false);
@@ -78,10 +78,10 @@ test('weekly confirmation names the SAMPA Weekly Newsletter', () => {
   assert.equal(bare.includes('SAMPA Updates'), false);
 });
 
-test('topic confirmation names the SAMPA Emerging Practice Monthly', () => {
+test('topic confirmation names the SAMPA Emerging Practice Quarterly', () => {
   const markup = render(createElement(NewsletterConfirmed), '/newsletter-confirmed?list=topic');
-  assert.match(markup, /subscribed to the SAMPA Emerging Practice Monthly/);
-  assert.match(markup, /a monthly look at an emerging addiction practice/);
+  assert.match(markup, /subscribed to the SAMPA Emerging Practice Quarterly/);
+  assert.match(markup, /a quarterly look at an emerging addiction practice/);
   assert.equal(markup.includes('Friday'), false);
   assert.equal(markup.includes('Weekly Topic'), false);
 });
@@ -90,7 +90,7 @@ test('a confirm link shows a confirm button and removes nothing on load', () => 
   const payload = Buffer.from(JSON.stringify({ e: 'a@b.co', l: ['daily', 'topic'], x: 1 })).toString('base64url');
   const markup = render(createElement(Subscriptions), `/subscriptions?confirm=${payload}.sig`);
   assert.match(markup, /Confirm and stop these emails/);
-  assert.match(markup, /SAMPA Daily News Roundup, SAMPA Emerging Practice Monthly/);
+  assert.match(markup, /SAMPA Daily News Roundup, SAMPA Emerging Practice Quarterly/);
   assert.equal(markup.includes('type="email"'), false);
 });
 
@@ -104,7 +104,7 @@ test('signup cards stay on the page and pre-check that page’s list', () => {
     const markup = render(createElement(NewsletterSignup, { variant: 'card', preset }), path);
     assert.match(markup, /SAMPA Weekly Newsletter/);
     assert.match(markup, /SAMPA Daily News Roundup/);
-    assert.match(markup, /SAMPA Emerging Practice Monthly/);
+    assert.match(markup, /SAMPA Emerging Practice Quarterly/);
     assert.match(markup, /Manage all email choices/);
     assert.match(markup, /href="\/subscriptions"/);
     assert.equal(markup.includes('href="/login"'), false);

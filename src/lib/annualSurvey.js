@@ -22,7 +22,7 @@ const BENEFITS = [
   'Education and the Addiction Medicine CAQ',
   'A community of addiction-medicine PAs',
   'Student and pre-PA pathways',
-  'News: weekly, daily, and the monthly topic brief',
+  'News: weekly, daily, and the quarterly topic brief',
 ];
 
 const EDUCATION_TOPICS = [

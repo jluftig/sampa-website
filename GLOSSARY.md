@@ -32,7 +32,7 @@ Words as Josh and the site use them. No implementation details here (see `CLAUDE
 
 **SAMPA Daily News Roundup**: The weekday email and the digest at `/news/daily`.
 
-**SAMPA Emerging Practice Monthly**: The page at `/news/topic` and its email. A monthly look at an emerging addiction practice. Distinct from the SAMPA Daily News Roundup and the SAMPA Weekly Newsletter.
+**SAMPA Emerging Practice Quarterly**: The page at `/news/topic` and its email. A quarterly look at an emerging addiction practice. Distinct from the SAMPA Daily News Roundup and the SAMPA Weekly Newsletter. The site string is `EMERGING_PRACTICE_NAME` in `src/lib/emergingPractice.js`. Before this rename the site and Brevo both used the singular “SAMPA Emerging Practice Monthly”.
 
 **Join**: Starting a new paid membership (`/join`).
 

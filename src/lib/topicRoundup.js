@@ -1,4 +1,5 @@
 import { isRealIsoDate, formatRoundupDate } from './dailyNewsLoad.js';
+import { applyEmergingPracticeName } from './emergingPractice.js';
 
 function payloadOf(mod) {
   if (mod && typeof mod === 'object' && mod.default && typeof mod.default === 'object') {
@@ -119,10 +120,10 @@ function parseFile(path, mod) {
     ok: true,
     issue: {
       date: stem,
-      title,
+      title: applyEmergingPracticeName(title),
       headline,
-      summary,
-      kicker,
+      summary: applyEmergingPracticeName(summary),
+      kicker: applyEmergingPracticeName(kicker),
       weekday: formatRoundupDate(stem),
       banner: data.draft === true ? 'Draft - pending clinical review' : null,
       path: `/news/topic/${stem}`,
