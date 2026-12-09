@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-09",
+  "title": "Addiction Daily Roundup",
+  "items": [
+    {
+      "headline": "Ohio bill on DeWine's desk would require in-person visits for REMS drugs, including buprenorphine",
+      "outlet": "Ohio Capital Journal",
+      "date": "Dec 9",
+      "summary": "Ohio House Bill 324, sent to Governor Mike DeWine on Dec 1, would require in-person appointments and follow-ups for prescriptions of drugs on the FDA's Risk Evaluation and Mitigation Strategies list, including drugs used to treat opioid use disorder. A coalition of licensed addiction treatment providers urged DeWine to veto the bill, warning that ending telehealth access to buprenorphine could reverse progress against overdoses and disproportionately affect Appalachian Ohio. The coalition asked lawmakers to exempt FDA-approved medications for opioid use disorder, noting that in-person addiction prescribers are scarce in many rural counties.",
+      "url": "https://ohiocapitaljournal.com/2026/12/09/ohio-bill-could-impact-opioid-treatment-other-issues-outside-of-abortion/"
+    },
+    {
+      "headline": "Huntington and Cabell County reach proposed $38 million opioid settlement with Cardinal Health and McKesson",
+      "outlet": "WV MetroNews",
+      "date": "Dec 8",
+      "summary": "The City of Huntington and Cabell County reached a proposed $38 million settlement with opioid distributors Cardinal Health and McKesson, to be split 50-50, after a federal judge ruled against the plaintiffs for a second time in November. The agreement still needs final approval, and the nearly decade-long lawsuit continues against AmerisourceBergen while the plaintiffs pursue an appeal. Huntington plans to put its share, minus legal fees, into a foundation that would fund evidence-based programs addressing substance use disorder.",
+      "url": "https://wvmetronews.com/2026/12/08/huntington-cabell-reaches-proposed-settlement-with-2-of-big-3-opioid-distributors-in-decade-long-lawsuit/"
+    },
+    {
+      "headline": "Federal ban on intoxicating hemp products is set to take effect Friday unless Congress intervenes",
+      "outlet": "Stateline",
+      "date": "Dec 8",
+      "summary": "Intoxicating hemp products are set to become illegal under federal law on Friday unless Congress delays a ban signed in November 2025 that limits hemp-derived products to no more than 0.4 milligrams of total THC per container. A House stopgap funding bill released Tuesday does not include a delay, and senators were still weighing hemp provisions as a government shutdown deadline approached. The change could pull widely sold THC gummies and drinks from gas stations and smoke shops, though it remains unclear how the federal government would enforce the ban.",
+      "url": "https://stateline.org/2026/12/08/what-to-know-about-a-looming-federal-ban-on-hemp-products/"
+    },
+    {
+      "headline": "NIDA awards Clear Scientific $10.3 million to advance fentanyl sequestrant CS-1103",
+      "outlet": "BioSpace",
+      "date": "Dec 8",
+      "summary": "Clear Scientific said it received a $10.3 million program from NIDA, part of the National Institutes of Health, to develop CS-1103, an injectable small-molecule sequestrant designed to bind and remove fentanyl from the body rather than block opioid receptors. The company said a Phase 2 trial found CS-1103 increased urinary fentanyl excretion 25-fold versus control without interfering with naloxone, and that FDA granted the drug Fast Track designation in May 2026. The award is meant to carry CS-1103 through a Phase 3 pilot study as a possible complement to naloxone for fentanyl overdose.",
+      "url": "https://www.biospace.com/press-releases/clear-scientific-secures-10-3-million-nida-program-to-fund-late-stage-clinical-development-for-fentanyl-reversal"
+    },
+    {
+      "headline": "University of Exeter stops Phase 3 trial of ketamine-based alcohol treatment SVN-001 early",
+      "outlet": "Solvonis Therapeutics",
+      "date": "Dec 9",
+      "summary": "Solvonis Therapeutics said the University of Exeter, sponsor of the MORE-KARE Phase 3 trial of SVN-001 in severe alcohol use disorder, decided to stop the UK trial early. An interim analysis indicated that variability in the data would require more participants than the original target of 280, and public funding from the MRC and NIHR was ending; the company said the decision was not related to safety. The trial has blinded data from 150 participants, and Solvonis is assessing options that include a possible new company-sponsored trial in Portugal.",
+      "url": "https://www.investegate.co.uk/announcement/rns/solvonis-therapeutics-plc--svns/research-development-update/9915428"
+    }
+  ]
+}
