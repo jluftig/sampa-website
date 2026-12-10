@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-10",
+  "title": "Addiction Daily Roundup",
+  "items": [
+    {
+      "headline": "House passes clean stopgap funding bill without relief for the December 11 federal hemp THC ban",
+      "outlet": "Cannabis Business Times",
+      "date": "Dec 9",
+      "summary": "The House voted 344-74 on December 9 for a continuing resolution that funds the government through March 19, 2027 and contains no provision to delay or soften the federal ban on intoxicating hemp products, which takes effect Friday. The Senate Appropriations Committee released a nearly identical package without hemp language, and the outlet reports 14 Senate Republicans back letting the ban proceed. Clinicians and state regulators should expect the ban to start on schedule unless the Senate acts before the Friday funding deadline.",
+      "url": "https://www.cannabisbusinesstimes.com/hemp/news/16580864/house-passes-funding-bill-omits-hemp-product-rescue-plan-senate-could-follow"
+    },
+    {
+      "headline": "Groups Recover Together adds kratom and 7-OH treatment in all 15 states as DEA order takes hold",
+      "outlet": "Behavioral Health Business",
+      "date": "Dec 9",
+      "summary": "Groups Recover Together launched a kratom and 7-OH use disorder service line across its 125 locations in 15 states, timed to the DEA's temporary Schedule I order on concentrated 7-OH. The program offers buprenorphine-naloxone (Suboxone), group and individual therapy, and social-needs support, with updated induction guidelines because product potency varies widely. Its clinicians warn that people using 7-OH daily could face withdrawal without support, a sign that treatment programs may see more of these patients as enforcement begins.",
+      "url": "https://bhbusiness.com/2026/12/09/groups-recover-together-launches-kratom-treatment-to-combat-nationwide-rise-in-7-oh-addictions/"
+    },
+    {
+      "headline": "Ontario health unit issues overdose alert after six suspected poisonings, one involving medetomidine",
+      "outlet": "CTV News Barrie",
+      "date": "Dec 9",
+      "summary": "Grey Bruce Public Health reported six suspected opioid-related poisonings in Owen Sound and Saugeen Shores between December 1 and 9, none fatal, with naloxone temporarily reversing each one. Fentanyl and medetomidine are suspected in one case, the other five are unidentified, and several people had prolonged sedation. Toronto's Drug Checking Service is reporting its highest toxicity levels on record, so clinicians should counsel patients that sedation may persist after naloxone when medetomidine is present.",
+      "url": "https://www.ctvnews.ca/barrie/article/gbph-issues-overdose-alert-in-response-to-six-suspected-drug-poisonings/"
+    },
+    {
+      "headline": "PET study links lower brain MAO-B levels to stronger cannabis craving, pointing to a possible treatment target",
+      "outlet": "Medical Xpress (McGill University)",
+      "date": "Dec 9",
+      "summary": "In a PET imaging study of 25 regular cannabis users and 19 nonusers published in the American Journal of Psychiatry, lower levels of the brain enzyme MAO-B were associated with stronger cravings, earlier first use, and greater use over the past year. Most of the users met criteria for cannabis use disorder, which has no approved medication. The study was small and cross-sectional, and whether altering MAO-B reduces craving is untested, so it identifies a hypothesis for trials rather than a treatment.",
+      "url": "https://medicalxpress.com/news/2026-12-brain-enzyme-treatment-cannabis-disorder.html"
+    },
+    {
+      "headline": "DEA renames \"Narcotic Treatment Programs\" as \"Opioid Treatment Programs\" in its regulations",
+      "outlet": "FDA Law Blog",
+      "date": "Dec 9",
+      "summary": "A DEA final rule published November 25 replaces the terms \"Narcotic Treatment Programs\" and \"NTPs\" with \"Opioid Treatment Programs\" and \"OTPs\" in agency regulations, ending a label used since 1974. DEA called it a nomenclature change that does not alter the definition of a narcotic drug or of the programs themselves, and said it aligns DEA wording with HHS and SAMHSA. The change is effective immediately and should simplify certification and licensure paperwork for methadone and buprenorphine programs.",
+      "url": "https://www.thefdalawblog.com/2026/12/narcotic-v-opioid-whats-in-a-name/"
+    }
+  ]
+}
