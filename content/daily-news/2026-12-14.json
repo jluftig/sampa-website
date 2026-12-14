@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-14",
+  "title": "Addiction Daily Roundup",
+  "items": [
+    {
+      "headline": "Mississippi officials investigate a cluster of suspected overdoses in Warren County after 11 hospitalizations",
+      "outlet": "WLBT",
+      "date": "Dec 13",
+      "summary": "Eleven people were hospitalized with overdose symptoms in Warren County on Saturday, and the sheriff said the street substance involved had not been identified; no deaths were reported. Two more people were hospitalized Sunday evening in Vicksburg, and police said they are examining brown pills known as \"Jigga\" marked \"INSTA\" and \"GRAM.\" Clusters of unexplained overdoses call for rapid local toxicology sharing and a low threshold for naloxone and supportive care in emergency departments.",
+      "url": "https://www.wlbt.com/2026/12/14/two-more-suspected-overdoses-reported-vicksburg-additional-information-released-about-pills-under-investigation/"
+    },
+    {
+      "headline": "Monitoring the Future: teen abstinence from alcohol, cannabis and nicotine stays at or near record highs",
+      "outlet": "News-Medical (NIH release)",
+      "date": "Dec 12",
+      "summary": "The 2026 survey of 21,368 students found current abstinence from alcohol, cannabis and nicotine of 91% among eighth graders, 83% among 10th graders and 70% among 12th graders. Past-year alcohol use fell among 10th graders to 20% and cannabis use fell among 12th graders to 21%, while daily energy drink use rose in all grades. The data suggest the post-2021 drop in youth substance use has not rebounded, which supports continued prevention screening and counseling in adolescent care.",
+      "url": "https://www.news-medical.net/news/20261212/US-teens-maintain-record-high-levels-of-abstinence-from-substance-use.aspx"
+    },
+    {
+      "headline": "Ohio governor signs law requiring in-person exams before REMS drugs, including buprenorphine",
+      "outlet": "Dayton Daily News",
+      "date": "Dec 12",
+      "summary": "Governor Mike DeWine signed the Patient Protection Act, which requires an in-person examination and a follow-up appointment before prescribing drugs on the FDA REMS list, including buprenorphine-naloxone products such as Suboxone. Telehealth providers have raised concerns about the effect on people in recovery. The law takes effect in early March 2027, so Ohio telehealth buprenorphine prescribers will need to plan for the change.",
+      "url": "https://www.daytondailynews.com/local/ohioans-to-need-in-person-exam-to-get-meds-for-abortion-opioid-addiction-others/article_2687addc-deab-5ac4-9d1f-afb30b2cd780.html"
+    },
+    {
+      "headline": "San Diego County jails report a sharp rise in seizures of non-prescribed Suboxone",
+      "outlet": "Times of San Diego",
+      "date": "Dec 13",
+      "summary": "Deputies confiscated nearly one and a half pounds of Suboxone from January through September, about 10 times the amount seized in all of 2023 and nearly double last year. One death in February involved buprenorphine combined with diazepam, methamphetamine and a decongestant. Diversion inside jails underscores the case for on-site, observed buprenorphine treatment and careful counseling about combining it with sedatives.",
+      "url": "https://timesofsandiego.com/crime/2026/12/13/drugs-seized-san-diego-county-jails-suboxone-opioids/"
+    },
+    {
+      "headline": "UToledo compound that lowered drinking in rats is a possible alcohol use disorder treatment",
+      "outlet": "UToledo News",
+      "date": "Dec 11",
+      "summary": "The lead compound, MC-100093, restores levels of the glutamate transporter GLT-1 and reduced drinking in alcohol-preferring male and female rats in studies published from 2022 to 2026. It was derived from the beta-lactam part of ceftriaxone without antibiotic activity, and a mouse study suggests it could be developed for opioid overdose. All results are from animals, so this is early-stage work that is not yet ready to change clinical practice.",
+      "url": "https://news.utoledo.edu/index.php/12_11_2026/cleaning-up-the-brains-excess-utoledo-research-targets-addiction-cravings"
+    }
+  ]
+}
