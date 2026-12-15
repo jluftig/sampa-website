@@ -12,7 +12,7 @@
 > the end of a work session; humans should too. Use absolute dates, never "last week".
 > Delete items instead of letting stale ones pile up — git history remembers.
 
-**Last updated:** 2026-12-08 (T88 is In Progress. Quiet rename of the topic news section to Quarterly Emerging Practice Review. Route stays `/news/topic`. T87, T86, and T61 stay In Progress.)
+**Last updated:** 2026-12-15 (T89 is In Progress. Patch Vite for CVE-2026-140097. T88, T87, T86, and T61 stay In Progress.)
 
 **Doc roles (one board — not three sources of truth):**
 
@@ -65,6 +65,7 @@ Parked claims — **not** Todo. Claim only when reactivation criteria in Notes a
 
 | ID | Task | Owner | Started | Notes |
 |----|------|-------|---------|-------|
+| T89 | Patch Vite CVE-2026-140097 | cursor | 2026-12-15 | Root `vite` `^5.2.0` (lock 5.4.21) to `^6.4.6`. `mobile/` vitest lock `vite` 8.1.3 to 8.1.7. GHSA-p4f5-76q4-ffq7. Needs Josh to merge. |
 | T88 | Quarterly Emerging Practice Review | cursor | 2026-12-08 | Quiet rename of the topic news section to Quarterly Emerging Practice Review. Subscription labels say SAMPA Quarterly Emerging Practice Review. Route stays `/news/topic`. Preference keys, Brevo list ids, and `BREVO_LIST_TOPIC` stay. |
 | T87 | Lock import-claim RPC | cursor | 2026-12-01 | `claim_member_import(uuid, text)` and `handle_new_user()` are executable by `anon` and `authenticated`. Draft PR adds `supabase/migrations/2026-12-01-lock-import-claim-rpc.sql`. Josh pastes that file in the Supabase SQL editor. Not applied to production. |
 | T86 | Merge-lane check | cursor | 2026-11-27 | Classifies each pull request from its file list. `tier-0` is one daily JSON, with or without `public/sitemap.xml`, or `docs/STATUS.md` only. A `daily-news/` branch outside that daily set fails the check. See `docs/merge-lanes.md`. |
