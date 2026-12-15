@@ -12,7 +12,7 @@
 > the end of a work session; humans should too. Use absolute dates, never "last week".
 > Delete items instead of letting stale ones pile up — git history remembers.
 
-**Last updated:** 2026-12-15 (T89 is In Progress. Patch Vite for CVE-2026-140097. T88, T87, T86, and T61 stay In Progress.)
+**Last updated:** 2026-12-15 (T89 is Done. Vite patched for CVE-2026-140097. T88, T87, T86, and T61 stay In Progress.)
 
 **Doc roles (one board — not three sources of truth):**
 
@@ -65,7 +65,6 @@ Parked claims — **not** Todo. Claim only when reactivation criteria in Notes a
 
 | ID | Task | Owner | Started | Notes |
 |----|------|-------|---------|-------|
-| T89 | Patch Vite CVE-2026-140097 | cursor | 2026-12-15 | Root `vite` `^5.2.0` (lock 5.4.21) to `^6.4.6`. `mobile/` vitest lock `vite` 8.1.3 to 8.1.7. GHSA-p4f5-76q4-ffq7. Needs Josh to merge. |
 | T88 | Quarterly Emerging Practice Review | cursor | 2026-12-08 | Quiet rename of the topic news section to Quarterly Emerging Practice Review. Subscription labels say SAMPA Quarterly Emerging Practice Review. Route stays `/news/topic`. Preference keys, Brevo list ids, and `BREVO_LIST_TOPIC` stay. |
 | T87 | Lock import-claim RPC | cursor | 2026-12-01 | `claim_member_import(uuid, text)` and `handle_new_user()` are executable by `anon` and `authenticated`. Draft PR adds `supabase/migrations/2026-12-01-lock-import-claim-rpc.sql`. Josh pastes that file in the Supabase SQL editor. Not applied to production. |
 | T86 | Merge-lane check | cursor | 2026-11-27 | Classifies each pull request from its file list. `tier-0` is one daily JSON, with or without `public/sitemap.xml`, or `docs/STATUS.md` only. A `daily-news/` branch outside that daily set fails the check. See `docs/merge-lanes.md`. |
@@ -77,11 +76,11 @@ Parked claims — **not** Todo. Claim only when reactivation criteria in Notes a
 
 | ID | Task | Owner | Done | Notes |
 |----|------|-------|------|-------|
+| T89 | Patch Vite CVE-2026-140097 | cursor | 2026-12-15 | **Merged PR #217** (`b83cd8b`). Root vite 5.4.21 to 6.4.6. `mobile/` vitest lock vite 8.1.3 to 8.1.7. GHSA-p4f5-76q4-ffq7. |
 | T85 | ASAM Behavioral Addictions comment on /policy | cursor | 2026-11-24 | **Merged PR #195** (`0eef412`). Public comment at `/policy/asam-behavioral-addictions-framework-2026`. Thirty-two line-cited comments and a PDF. |
 | T84 | House-style content term lint in CI | cursor | 2026-11-23 | **Merged PR #193** (`f1c5954`). The `content-terms` job runs `npm run test:content-terms` and `npm run lint:content` on every pull request. Prior-auth “PA” is advisory and does not fail CI. |
 | T82 | Restore daily news, daily archive, and news feature CI | cursor | 2026-11-23 | **Merged PR #188** (`6475153`). `news` runs `test:daily-news`, `test:daily-archive`, and `test:news-features` on every pull request. Assertions follow the files on disk. Josh can mark the `news` check required. |
 | T83 | One route list, and remove `/news/daily/archive` | cursor | 2026-11-22 | **Merged PR #191** (`e0cfb27`) and **#190** (`b044202`). `/news/daily/archive` redirects to `/news/daily`. A route manifest is the only route list, and CI fails when App, Vercel, the sitemap, or nav drift from it. |
-| T81 | New-membership Google Ads conversion | cursor | 2026-11-17 | **Merged PR #172** (`e78eb5e`). Live on production. `VITE_GOOGLE_ADS_NEW_MEMBERSHIP_LABEL` is set. The Ads campaign stays paused until a real paid-checkout attribution check passes on www. Campaign launch is not done. |
 
 ### Task workflow (agents + humans)
 
