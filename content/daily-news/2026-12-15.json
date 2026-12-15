@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-15",
+  "title": "Addiction Daily Roundup",
+  "items": [
+    {
+      "headline": "SAMHSA awards $218.5 million to expand Certified Community Behavioral Health Clinics in 217 communities",
+      "outlet": "HHS",
+      "date": "Dec 14",
+      "summary": "HHS, through SAMHSA, announced $218.5 million in grants to strengthen existing Certified Community Behavioral Health Clinics (CCBHCs), open new ones, and help Delaware, South Dakota and the District of Columbia prepare for the CCBHC Medicaid Demonstration Program. The funding is projected to reach up to $866 million over four years, including $127.2 million for existing clinics in 128 communities and $88.3 million for new clinics in 89 communities. CCBHCs provide substance use disorder treatment alongside mental health and crisis care, so the awards affect referral and treatment capacity in the funded communities.",
+      "url": "https://www.hhs.gov/press-room/samhsa-awards-funding-expand-certified-community-behavioral-health-clinics.html"
+    },
+    {
+      "headline": "Hennepin EMS Bridge Team follows up with overdose survivors after paramedics give naloxone or buprenorphine",
+      "outlet": "MPR News",
+      "date": "Dec 15",
+      "summary": "Three years ago, Hennepin EMS became the first U.S. EMS agency to let paramedics give buprenorphine without a physician present. That protocol led to the Bridge Team, six paramedics based at HCMC who follow up with patients in the weeks after a nonfatal opioid emergency and help connect them to ongoing care, supported by a five-year CDC grant through the Minnesota Department of Health. The model treats reversal as the start of care rather than the end, which gives hospitals and clinics a possible handoff point for people who decline transport.",
+      "url": "https://www.mprnews.org/story/2026/12/15/hennepin-county-ems-bridge-team-aids-overdose-survivors-long-after-the-emergency-ends"
+    },
+    {
+      "headline": "Medi-Cal buprenorphine users more than quadrupled since 2015; some recovery leaders question long-term use",
+      "outlet": "CalMatters",
+      "date": "Dec 14",
+      "summary": "The number of Medi-Cal members on buprenorphine more than quadrupled between 2015 and 2025, with about 55,000 enrollees prescribed it last year, according to state data. Statewide opioid-related overdose deaths have declined since the 2023 peak while use kept rising, and San Francisco's Medi-Cal count rose 44% from 2024 to 2025 while total overdose deaths fell by less than 2%. Some clinicians compare long-term buprenorphine to maintenance medication for chronic disease, while some recovery program leaders question its value outside residential care, so the debate bears on how programs frame treatment duration.",
+      "url": "https://calmatters.org/health/2026/12/buprenorphine-opioid-prescriptions/"
+    },
+    {
+      "headline": "Cuyahoga County overdose deaths remain elevated, with cocaine and fentanyl often found together",
+      "outlet": "Spectrum News 1",
+      "date": "Dec 14",
+      "summary": "The Cuyahoga County Medical Examiner's Office reports similar numbers of suspected overdose deaths more than a month after a public health alert that followed 40 suspected overdose deaths in five weeks. Among deaths since the alert, 14 preliminary toxicology screens showed cocaine and six showed fentanyl; fentanyl was involved in 36% of the suspected cocaine overdoses, and cocaine in 83% of the suspected fentanyl overdoses. County health officials recommend carrying naloxone and testing substances for fentanyl, which is a reminder to counsel people who use stimulants about fentanyl exposure.",
+      "url": "https://spectrumnews1.com/oh/columbus/news/2026/12/14/overdose-trends-in-cuyahoga-county"
+    },
+    {
+      "headline": "Bipartisan RESPOND Act would make Medicaid mobile crisis funding permanent, including substance use crises",
+      "outlet": "Office of Rep. Andrea Salinas",
+      "date": "Dec 14",
+      "summary": "A bipartisan group of House members introduced the RESPOND Act, with companion Senate legislation from four senators. It would give states enhanced federal Medicaid funding for four years, then their regular match, for community-based mobile crisis services covering mental health, behavioral and substance use crises, plus $15 million in planning grants for 988 and 911 coordination. The current enhanced 85% match expires March 31, 2027, so state Medicaid and crisis-response leaders will watch whether Congress acts before then.",
+      "url": "https://salinas.house.gov/media/press-releases/salinas-kennedy-tonko-fitzpatrick-introduce-bipartisan-bill-strengthen-mobile"
+    }
+  ]
+}
