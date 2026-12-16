@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-16",
+  "title": "Addiction Daily Roundup",
+  "items": [
+    {
+      "headline": "Senate Judiciary holds first congressional hearing on kratom, with calls to restrict all forms",
+      "outlet": "The Washington Times",
+      "date": "Dec 15",
+      "summary": "The Senate Judiciary Committee held Congress's first hearing on kratom on Dec 15, where Chairman Chuck Grassley said the administration \"listened to the wrong people\" by limiting Schedule I controls to concentrated 7-OH and MGPI products above a threshold. Witnesses, including two mothers whose sons died, urged bans on all kratom, including leaf products, and no industry or administration representatives testified. The hearing shows pressure to go beyond the Dec 9 DEA orders, which clinicians and policy leaders should track as rules for kratom and 7-OH products may keep changing.",
+      "url": "https://www.washingtontimes.com/news/2026/dec/15/grassley-trump-administration-listened-wrong-people-kratom/"
+    },
+    {
+      "headline": "Dallas Fire-Rescue launches Bridge to Treatment, linking consenting patients to addiction care",
+      "outlet": "City of Dallas",
+      "date": "Dec 15",
+      "summary": "Dallas Fire-Rescue launched its Bridge to Treatment program, which, when medically appropriate, connects 911 patients with opioid, alcohol, stimulant or sedative use disorders directly to a community treatment partner rather than defaulting to an emergency department. Paramedics confirm a consenting, medically stable patient is accepted by a partner such as Parkland Pathways to Recovery Clinic or Homeward Bound, then transport the patient there. In a later phase, paramedics may start buprenorphine in the field for eligible patients in opioid withdrawal, a model other EMS systems may watch.",
+      "url": "https://content.govdelivery.com/accounts/TXDALLAS/bulletins/4367c71"
+    },
+    {
+      "headline": "Tyler's Law on HHS guidance for fentanyl testing in emergency departments heads to the President",
+      "outlet": "Office of Sen. Jim Banks",
+      "date": "Dec 14",
+      "summary": "The Senate passed Tyler's Law late on Friday, Dec 11, and with both chambers having acted, the bipartisan bill now goes to the President. It directs HHS to study how often, and at what cost and benefit, hospital emergency departments test overdose patients for fentanyl, then issue guidance on whether EDs should test routinely. Because the bill calls for a study and guidance rather than a testing mandate, ED leaders will want to watch what HHS recommends if it is signed.",
+      "url": "https://www.banks.senate.gov/news/press-releases/sen-banks-tylers-law-heads-to-president-trumps-desk/"
+    },
+    {
+      "headline": "Yale trial: 300 mg/day pregnenolone, but not 500 mg, reduced heavy drinking in alcohol use disorder",
+      "outlet": "Yale School of Medicine",
+      "date": "Dec 9",
+      "summary": "In an eight-week randomized trial published Dec 9 in the American Journal of Psychiatry, 85 adults with alcohol use disorder received pregnenolone 300 mg/day, 500 mg/day or placebo, plus weekly counseling. Both doses reduced craving and depressive symptoms versus placebo, but only 300 mg reduced drinking: 79% of that group reported no heavy drinking days by week eight, versus 44% on placebo. The small trial is early evidence, but it points to neurosteroid pathways as a possible new avenue for alcohol use disorder treatment.",
+      "url": "https://medicine.yale.edu/news-article/natural-steroids-to-treat-alcohol-use-disorder/"
+    },
+    {
+      "headline": "Model projects overdose prevention centers could cut harms 25% to 76% among people who use them",
+      "outlet": "News-Medical",
+      "date": "Dec 15",
+      "summary": "A University of Bristol-led modeling study in Addiction estimated the impact of an overdose prevention center in Bristol and Glasgow over five years. It projected reductions in overdose deaths and emergency care use, new hepatitis C infections, and skin and soft tissue infections among people using the centers of about 25% to 38% in conservative scenarios and 54% to 76% in the most favorable ones. The authors note the estimates depend on assumptions about attendance and risk reduction, so they show potential rather than measured effects, which matters as U.S. cities weigh similar sites.",
+      "url": "https://www.news-medical.net/news/20261215/Overdose-prevention-centers-could-reduce-drug-related-harms-by-up-to-7625.aspx"
+    }
+  ]
+}
