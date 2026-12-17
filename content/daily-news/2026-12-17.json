@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-17",
+  "title": "Addiction Daily Roundup",
+  "items": [
+    {
+      "headline": "CDC final data: U.S. overdose death rate fell 13% in 2025, to 69,391 deaths",
+      "outlet": "CDC National Center for Health Statistics",
+      "date": "Dec 17",
+      "summary": "Final mortality data from CDC's National Center for Health Statistics show 69,391 U.S. drug overdose deaths in 2025, with the age-adjusted rate down 13.0% from 23.1 to 20.1 per 100,000. Rates fell for all age groups, most among ages 15 to 24 (24.7%), and for deaths involving synthetic opioids other than methadone, from 14.3 to 11.3 per 100,000. Rates stayed similar for American Indian and Alaska Native people, who had the highest rate in both years, a gap clinicians and policy leaders should keep in view as national deaths decline.",
+      "url": "https://www.cdc.gov/nchs/pressroom/releases/20261217.html"
+    },
+    {
+      "headline": "San Mateo County evaluation: settlement funds expanded withdrawal care, jail treatment and naloxone",
+      "outlet": "County of San Mateo",
+      "date": "Dec 16",
+      "summary": "An independent American Institutes for Research evaluation of San Mateo County's use of opioid settlement funds in fiscal year 2025-26 found referrals to supported withdrawal management rose from 79 to 649, and people receiving voluntary addiction medications in county jails nearly tripled, from 40 to 110. Naloxone distribution rose from 1,733 to 2,495 units, and the county spent about $1.6 million in settlement funds that year, 42% of it on expanding medication treatment. Evaluators flagged limited treatment beds, shortages of sober living and housing, and staffing gaps, challenges other counties using settlement funds may share.",
+      "url": "https://www.smcgov.org/ceo/news/independent-evaluation-finds-opioid-settlement-investments-expanding-treatment-and"
+    },
+    {
+      "headline": "Vicksburg overdose cluster pills contained methamphetamine and bromazolam, not fentanyl, state says",
+      "outlet": "The Vicksburg Post",
+      "date": "Dec 16",
+      "summary": "Mississippi State Health Officer Dr. Dan Edney said laboratory testing of a pill recovered during the investigation into last weekend's suspected overdoses in Vicksburg identified methamphetamine and bromazolam, a potent synthetic benzodiazepine, with no fentanyl detected. Nine people were hospitalized Saturday and two more suspected overdoses were reported Sunday, and Edney said he had not heard of any deaths. Because bromazolam overdoses do not respond to naloxone the way opioid overdoses do, ED clinicians should consider designer benzodiazepines when sedated overdose patients do not improve as expected.",
+      "url": "https://www.vicksburgpost.com/news/they-would-have-died-for-sure-edney-reveals-drug-findings-in-vicksburg-overdose-investigation"
+    },
+    {
+      "headline": "BMC study: bystanders gave naloxone in just 17% of overdoses when people used opioids alone",
+      "outlet": "HealthCity",
+      "date": "Dec 15",
+      "summary": "A Boston Medical Center study in the International Journal of Drug Policy followed 268 people with opioid use disorder and prior overdose in Boston and San Francisco, finding nearly two-thirds of overdose survivors used opioids alone or unmonitored. Among 382 nonfatal overdoses, bystanders gave naloxone in 62% of monitored overdoses, 48% of unmonitored ones and 17% of solitary ones. A new BMC trial is testing whether a brief in-clinic intervention helps more overdose survivors use SafeSpot, a 24/7 peer-led overdose prevention hotline, since naloxone cannot help when no one is there to give it.",
+      "url": "https://healthcity.bmc.org/as-winter-deepens-isolation-a-new-trial-aims-to-reach-people-using-drugs-alone/"
+    },
+    {
+      "headline": "Overdose deaths among U.S. adolescents ages 12 to 17 fell 38.8% from 2022 to 2024",
+      "outlet": "JAMA Pediatrics",
+      "date": "Dec 14",
+      "summary": "A JAMA Pediatrics research letter using CDC mortality data counted more than 3,500 drug overdose deaths among U.S. adolescents ages 12 to 17 from 2018 to 2024, about 66% of them involving fentanyl. Deaths peaked at 721 in 2022 and fell about 39% to 441 in 2024, and fentanyl-related deaths fell by more than half from their 2023 peak, to 248. Rates remained elevated compared with pre-pandemic levels and inequities persisted for Hispanic and Black adolescents, so clinicians should keep screening, naloxone and treatment access for adolescents on the agenda.",
+      "url": "https://doi.org/10.1001/jamapediatrics.2026.5758"
+    }
+  ]
+}
