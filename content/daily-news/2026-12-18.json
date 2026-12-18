@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-18",
+  "title": "Addiction Daily Roundup",
+  "items": [
+    {
+      "headline": "Senate report alleges inadequate care and fraudulent billing at New Season methadone clinics in New Hampshire",
+      "outlet": "Sen. Maggie Hassan",
+      "date": "Dec 17",
+      "summary": "Sen. Maggie Hassan released a Senate Finance health subcommittee minority report alleging that methadone clinics run by New Season, a private equity-owned company and the largest methadone clinic owner in New Hampshire, at times failed to provide adequate treatment planning and counseling and documented services that did not happen. Based on more than 30 hours of interviews and documents from accreditor CARF, the report asks the HHS Inspector General to investigate potential False Claims Act violations, putting oversight of methadone clinics in focus for clinicians and policymakers.",
+      "url": "https://www.hassan.senate.gov/news/press-releases/senator-hassan-raises-allegations-of-inadequate-addiction-treatment-and-fraudulent-billing-at-major-private-equity-owned-methadone-clinic-operator"
+    },
+    {
+      "headline": "AMA Substance Use and Pain Care Task Force releases updated recommendations on pain and addiction care",
+      "outlet": "American Medical Association",
+      "date": "Dec 18",
+      "summary": "The AMA's Substance Use and Pain Care Task Force, representing more than 25 organizations across organized medicine, released updated recommendations for physicians and policymakers on evidence-based, patient-centered care for people with pain and people with substance use disorders. The recommendations span five domains: individualized care, removing barriers to treatment, public health and secondary prevention, collaboration across stakeholders, and stronger data collection and surveillance. The update gives clinicians and policy leaders a current set of organized-medicine priorities for patients with pain or a substance use disorder.",
+      "url": "https://www.ama-assn.org/health-care-advocacy/advocacy-update/dec-18-2026-national-advocacy-update"
+    },
+    {
+      "headline": "California report: only 17% of Prop 36 felony drug cases led to treatment placement",
+      "outlet": "Center on Juvenile and Criminal Justice",
+      "date": "Dec 16",
+      "summary": "A Center on Juvenile and Criminal Justice report found California felony drug arrests rose nearly 50% in 2025, the first year of Proposition 36, with 82% of drug arrests involving people 30 and older. Citing Judicial Council data, it says only 17% of felony drug cases filed under Prop 36 resulted in treatment placement and just 0.3% ended in dismissal after successful completion. Because Prop 36 was promoted as a treatment measure, the findings raise questions for clinicians and policymakers about whether treatment is reaching people charged under it.",
+      "url": "https://www.cjcj.org/reports-publications/report/californias-new-war-on-drugs"
+    },
+    {
+      "headline": "Meta-analysis: topiramate regimens more than doubled continuous abstinence in cocaine and crack use disorders",
+      "outlet": "Addiction",
+      "date": "Dec 16",
+      "summary": "A systematic review and meta-analysis in Addiction pooled seven double-blind, placebo-controlled trials with 791 participants of topiramate, alone or with prescription amphetamines, for cocaine and crack use disorders. Topiramate-containing regimens were associated with higher continuous abstinence (risk ratio 2.41, 95% CI 1.48 to 3.91), while treatment retention was similar between groups (risk ratio 1.02). With no approved medication for cocaine use disorder, and certainty of evidence rated moderate to very low, clinicians should weigh the abstinence signal against the limited evidence.",
+      "url": "https://doi.org/10.1111/add.70675"
+    },
+    {
+      "headline": "Study: 40.6% of patients in substance use treatment reported past-year intimate partner violence",
+      "outlet": "BMJ Mental Health",
+      "date": "Dec 17",
+      "summary": "A BMJ Mental Health cohort study of patients at 75 substance use disorder treatment facilities in 12 states found 2,279 of 5,610 patients (40.6%) reported past-year intimate partner violence, including 51.0% of women and 35.6% of men. Exposure was linked to poorer mental health at treatment entry but steeper improvement during treatment, and PTSD symptom severity partly explained its association with discharge outcomes. The authors suggest routine, non-stigmatizing assessment of intimate partner violence and PTSD symptoms across sexes to support trauma-informed substance use care.",
+      "url": "https://doi.org/10.1136/bmjment-2026-302977"
+    }
+  ]
+}
