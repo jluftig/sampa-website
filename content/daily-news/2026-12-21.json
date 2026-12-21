@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-21",
+  "title": "Addiction Daily Roundup",
+  "items": [
+    {
+      "headline": "Congress passes health package that APA says expands access to mental health and substance use care",
+      "outlet": "American Psychiatric Association",
+      "date": "Dec 20",
+      "summary": "Congress passed the Health Care Extenders and Improvement Act, which the Senate cleared by voice vote on Dec 20 after the House passed it 358-6, and sent it to the President. The American Psychiatric Association said the package funds integrated primary and behavioral health care, adds graduate medical education funding for psychiatry residencies, and creates a permanent payment system for Certified Community Behavioral Health Clinics. If signed, those provisions could widen access to mental health and substance use care.",
+      "url": "https://www.psychiatry.org/news-room/news-releases/apa-applauds-congress-for-legislation-to-improve-access-to-mental-health-and-substance-use-care/"
+    },
+    {
+      "headline": "FDA authorizes the first xylazine detection tests for human urine, including a five-minute rapid test",
+      "outlet": "U.S. Food and Drug Administration",
+      "date": "Dec 18",
+      "summary": "The FDA granted the first marketing authorizations for tests intended to preliminarily detect xylazine in urine: the laboratory ARK Xylazine Assay and the Instanosis Xylazine Rapid Test, which gives visually read results in five minutes for point-of-care and over-the-counter use. Both screen at a cutoff of 10 ng/mL, and a positive result still needs confirmation with a more specific chemical method. Because xylazine does not respond to naloxone, faster detection can help clinicians and first responders assess overdoses that are harder to manage.",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use"
+    },
+    {
+      "headline": "FDA grants Breakthrough Therapy designation to pemvidutide for alcohol use disorder",
+      "outlet": "Altimmune",
+      "date": "Dec 21",
+      "summary": "Altimmune said the FDA granted Breakthrough Therapy designation to pemvidutide, an investigational dual glucagon and GLP-1 receptor agonist, for alcohol use disorder, and called it the first alcohol use disorder candidate to receive that designation. The company cited Phase 2 RECLAIM results in which pemvidutide reduced heavy drinking days by 4.20 days per week from baseline, compared with 2.75 days with placebo, at week 24. The designation is meant to speed development of a possible new medication for alcohol use disorder.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425079/0/en/altimmune-receives-fda-breakthrough-therapy-designation-for-pemvidutide-in-alcohol-use-disorder.html"
+    },
+    {
+      "headline": "Orphines, synthetic opioids about 10 times as potent as fentanyl, have spread to more than two dozen states",
+      "outlet": "NPR",
+      "date": "Dec 18",
+      "summary": "NPR reported on a Bellingcat investigation finding that orphines, a class of synthetic opioids roughly 10 times as potent as fentanyl, have spread to more than two dozen U.S. states and have been linked to hundreds of deaths worldwide over several years. The reporter said many people may not know they are taking them, and described Knox County, Tennessee, as a hotspot for deaths involving cychlorphine, an orphine, partly because local officials test for it. Clinicians should watch for these emerging synthetic opioids even as fentanyl-involved overdose deaths have declined.",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6079886/a-new-kind-of-synthetic-opioid-ten-times-as-potent-as-fentanyl-is-on-the-rise"
+    },
+    {
+      "headline": "Case series: 69% of patients stayed on buprenorphine 7 days after a low-dose overlap switch from methadone",
+      "outlet": "Substance Use & Addiction Journal",
+      "date": "Dec 19",
+      "summary": "A retrospective chart review at one opioid treatment program followed 83 patients who attempted an outpatient low-dose overlap transition from methadone to buprenorphine between March 2020 and January 2026. At 7 days, 69% (57 of 83) were retained on buprenorphine and 92% (76 of 83) were retained on buprenorphine or methadone, including patients on methadone doses up to 170 mg; precipitated withdrawal was a clinical concern in 4.8% (4 of 83). The findings suggest outpatient low-dose overlap transitions can be feasible without first lowering the methadone dose, though this is a single-program case series.",
+      "url": "https://doi.org/10.1177/29767342261515766"
+    }
+  ]
+}
