@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-22",
+  "title": "Addiction Daily Roundup",
+  "items": [
+    {
+      "headline": "Justice Department sues to shut down Rhode Island's state-licensed overdose prevention center",
+      "outlet": "U.S. Department of Justice",
+      "date": "Dec 21",
+      "summary": "The Justice Department filed a civil enforcement action against Project Weber/RENEW, alleging that the nonprofit manages at least one site in Providence, Rhode Island, that permits the use of illegal drugs in violation of the Controlled Substances Act. The department asked the court for a decree that the operator's actions violate federal law. The case tests whether a state-sanctioned supervised drug use site can continue operating under federal law.",
+      "url": "https://www.justice.gov/opa/pr/department-justice-sues-rhode-island-drug-injection-site-operator"
+    },
+    {
+      "headline": "Combating Illicit Xylazine Act clears Congress and heads to the President",
+      "outlet": "Senate Judiciary Committee",
+      "date": "Dec 21",
+      "summary": "Senators Chuck Grassley and Catherine Cortez Masto said their Combating Illicit Xylazine Act passed the Senate unanimously this weekend and the House 358-6 as part of the Health Care Extenders and Improvement Act, and now awaits the President's signature. The bill would classify xylazine as a Schedule III drug, let the DEA track its manufacturing, require a report on its prevalence and risks, and protect legitimate veterinary use. If signed, it would give federal law enforcement new tools against xylazine, a veterinary tranquilizer often mixed into fentanyl that does not respond to naloxone.",
+      "url": "https://www.judiciary.senate.gov/press/rep/releases/grassley-cortez-masto-legislation-to-combat-illicit-xylazine-act-will-soon-become-law"
+    },
+    {
+      "headline": "EHR prompts led clinicians to write about 2,000 fewer opioid prescriptions in a trial at 86 clinics",
+      "outlet": "USC Schaeffer Center",
+      "date": "Dec 21",
+      "summary": "In a randomized trial at 86 primary care clinics in California and Illinois, clinicians who received electronic health record prompts showing a patient's opioid history and asking them to justify a prescription wrote about 2,000 fewer opioid prescriptions over 18 months than clinicians without the prompts, and about 800 fewer in the six months after. About a quarter of 731 long-term, high-dose patients agreed to taper, and emergency department visits did not rise. The JAMA Internal Medicine study suggests simple prompts can support safer opioid prescribing without pushing patients out of care.",
+      "url": "https://schaeffer.usc.edu/research/opioid-prescribing-declined-electronic-health-record-prompts/"
+    },
+    {
+      "headline": "Nebraska finalizes Sackler family opioid settlement worth more than $19.7 million over 15 years",
+      "outlet": "Nebraska Attorney General",
+      "date": "Dec 21",
+      "summary": "Nebraska Attorney General Mike Hilgers said the state took steps to finalize its settlement with members of the Sackler family over their role in Purdue Pharma's opioid sales, as part of a bipartisan multistate effort. Nebraska is eligible to receive more than $19.7 million over 15 years, and the settlement requires Purdue to make more than 30 million documents public and bars the Sacklers from manufacturing or selling opioids anywhere in the United States. The payments add to opioid settlement funds states can direct to treatment and prevention.",
+      "url": "https://ago.nebraska.gov/attorney-general-hilgers-finalizes-settlement-sackler-family-over-its-role-opioid-crisis"
+    },
+    {
+      "headline": "Holiday study: people trying to drink less averaged 1.4 more units a day over Christmas",
+      "outlet": "University of Bath",
+      "date": "Dec 22",
+      "summary": "An analysis of more than 500,000 daily diary entries from over 14,000 UK users of the Drink Less app, published in BMC Research Notes, found alcohol intake rose by an average of 1.4 units a day, about a 125 ml glass of wine, over Christmas and New Year compared with the rest of the year. Drinking peaked between Christmas Eve and Boxing Day and again on New Year's Eve, with worse next-day hangovers, then dropped through January. The researchers suggest the holidays are a useful time for campaigns highlighting near-term benefits of drinking less.",
+      "url": "https://www.bath.ac.uk/announcements/tis-the-season-for-a-sharp-rise-in-drinking-and-hangover-symptoms-study-finds"
+    }
+  ]
+}
