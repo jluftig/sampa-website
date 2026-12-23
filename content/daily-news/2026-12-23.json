@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-23",
+  "title": "Addiction Daily Roundup",
+  "items": [
+    {
+      "headline": "FDA approves KLADGLO, a twice-daily oral non-opioid, for moderate-to-severe acute pain",
+      "outlet": "Viatris",
+      "date": "Dec 22",
+      "summary": "Viatris said the FDA approved KLADGLO, a twice-daily oral formulation of the NSAID meloxicam, for adults with moderate-to-severe acute pain, including pain after surgery. In two Phase 3 trials, 56.9% of patients were opioid-free after bunionectomy, compared with 33.1% on placebo, and 73.0% were opioid-free after hernia repair, compared with 58.6% on placebo. The approval adds another non-opioid option for clinicians managing acute pain.",
+      "url": "https://www.prnewswire.com/news-releases/viatris-receives-fda-approval-of-kladglo-for-adults-with-moderate-to-severe-acute-pain-strengthening-its-leadership-position-in-non-opioid-pain-management-302973990.html"
+    },
+    {
+      "headline": "Epic: fentanyl testing in ED overdose visits quadrupled since 2022, but emerging drugs are rarely tested",
+      "outlet": "Epic Research",
+      "date": "Dec 22",
+      "summary": "An Epic Research analysis of more than 1 million emergency department encounters with an overdose diagnosis found fentanyl testing rose from fewer than 10% of encounters in early 2022 to nearly 42% in the third quarter of 2026. Testing for xylazine, kratom, carfentanil and other fentanyl analogs still occurred in less than 0.15% of those visits in the third quarter of 2026. The gap means clinicians may miss drugs that change overdose care and referral to treatment.",
+      "url": "https://www.epicresearch.org/articles/fentanyl-testing-in-overdose-visits-is-up-but-gaps-remain-for-newer-synthetic-opioids-and-emerging-drugs/"
+    },
+    {
+      "headline": "Senate confirms Timothy Westlake as SAMHSA leader and HHS assistant secretary",
+      "outlet": "SAMHSA",
+      "date": "Dec 20",
+      "summary": "SAMHSA said the Senate confirmed Timothy Westlake, an emergency physician who had been the agency's chief of staff since April 2026, as assistant secretary for mental health and substance use. Medscape reported the vote was 50-47, and SAMHSA said he will take office after the President signs his commission. As SAMHSA's leader, he will oversee federal efforts on overdose prevention, substance use treatment and recovery.",
+      "url": "https://www.samhsa.gov/newsroom/press-announcements/20261220/us-senate-confirms-dr-westlake-assistant-secretary-mental-health-substance-use"
+    },
+    {
+      "headline": "Hassan and Grassley introduce bill to reward coordination between community behavioral health clinics",
+      "outlet": "Sen. Maggie Hassan",
+      "date": "Dec 22",
+      "summary": "Senators Maggie Hassan and Chuck Grassley introduced the bipartisan Connecting Community Behavioral Health Act, aimed at better coordination of addiction treatment and mental health care between community health centers and community behavioral health clinics. The bill would let states make additional Medicaid payments to clinics and health centers that coordinate patient care, and it would tie those payments to patient outcomes. The proposal targets patients who are turned away because they are unfamiliar with different community systems of care.",
+      "url": "https://www.hassan.senate.gov/news/press-releases/senators-hassan-grassley-introduce-bipartisan-bill-to-strengthen-coordination-between-community-health-services"
+    },
+    {
+      "headline": "England plans to let homeless hostels and outreach teams supply naloxone without a prescription",
+      "outlet": "UK Department of Health and Social Care",
+      "date": "Dec 22",
+      "summary": "The UK Department of Health and Social Care said a change in the law will let hostels, day centres, outreach teams and eligible temporary and supported accommodation supply naloxone without a prescription. Councils in England can also apply to a £500,000 pilot, expected to launch in early 2027 at around six sites, to test secure emergency naloxone boxes in areas with high rates of homelessness. The change is aimed at people experiencing homelessness, who face a higher risk of opioid overdose.",
+      "url": "https://www.gov.uk/government/news/life-saving-overdose-medicine-to-be-available-at-homeless-hostels"
+    }
+  ]
+}
