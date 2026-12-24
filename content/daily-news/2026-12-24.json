@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-24",
+  "title": "Addiction Daily Roundup",
+  "items": [
+    {
+      "headline": "KFF: most Medicaid adults with a substance use disorder face 2027 work requirements",
+      "outlet": "KFF",
+      "date": "Dec 23",
+      "summary": "KFF found that more than two-thirds of Medicaid-covered adults under 65 with a substance use disorder (67%) or an opioid use disorder (69%) qualify through the ACA expansion pathway, about 2.4 million people. Starting January 1, 2027, that group must meet work requirements unless an exclusion applies, such as qualifying treatment or medical frailty, and 37% of Medicaid-accepting substance use treatment facilities in 2024 were for-profit and would not count as qualifying programs. Difficulty proving an exclusion could cost some adults coverage and interrupt treatment.",
+      "url": "https://www.kff.org/medicaid/medicaid-work-requirements-and-substance-use-disorders-exclusion-pathways-and-challenges/"
+    },
+    {
+      "headline": "Study: 1 in 8 major-surgery patients in England were still prescribed opioids 3 to 6 months later",
+      "outlet": "BMC Medicine",
+      "date": "Dec 23",
+      "summary": "A University of Manchester study of 375,333 adults who had major surgery in England between 2000 and 2020 found that 12.2% received further opioid prescriptions 91 to 180 days after discharge. Among the 91,528 who received an opioid within 30 days of discharge, 50.1% had those later prescriptions, and patients who had used opioids before surgery had more than seven times the odds of persistent prescribing. The authors said the move from hospital to home is a chance to review pain treatment and plan a safe opioid taper.",
+      "url": "https://medicalxpress.com/news/2026-12-opioid-persists-months-major-surgery.html"
+    },
+    {
+      "headline": "Preprint: one 30 mg psilocybin dose plus buprenorphine raised opioid abstinence at 8 weeks in a small trial",
+      "outlet": "medRxiv",
+      "date": "Dec 22",
+      "summary": "A Johns Hopkins preprint of the BIPOD double-blind trial reported that 6 of 11 participants (55%) who received 30 mg of psilocybin after starting buprenorphine were abstinent from other opioids in weeks 5 to 8, compared with 1 of 9 (11%) who received a 1 mg control dose. The 20-person trial stopped at its first planned analysis after meeting an efficacy criterion, and psilocybin did not increase buprenorphine adherence. The authors said the result supports a larger trial, while noting the small sample and wide uncertainty; the preprint has not been peer reviewed.",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.18.26370893v2"
+    },
+    {
+      "headline": "Wales tells health boards that budgets and local caps should not decide access to injectable buprenorphine",
+      "outlet": "Welsh Government",
+      "date": "Dec 21",
+      "summary": "A Welsh health circular published December 21 requires health boards, with immediate effect, to make prolonged-release injectable buprenorphine available to people for whom it is clinically appropriate. The circular says prescribing appears to have remained capped in some areas and that demand is not being met, and it redirects £3 million previously ringfenced for that prescribing toward psychological support, including £500,000 for a support hub and £1.5 million for local services. The guidance ties access to clinical need rather than local budgets or quotas.",
+      "url": "https://www.gov.wales/injectable-buprenorphine-buvidalr-opioid-dependence-welsh-health-circular-whc2026028-html"
+    },
+    {
+      "headline": "New York awards more than $55 million for problem gambling treatment, peers and prevention",
+      "outlet": "New York State Governor",
+      "date": "Dec 22",
+      "summary": "Governor Kathy Hochul announced more than $55 million in awards to expand prevention, treatment, harm reduction and recovery services for problem gambling across New York. The awards include $22.9 million to widen treatment access for uninsured or financially struggling New Yorkers, $15.5 million for peers with lived experience at recovery centers, $9.9 million over five years for a Gambling Addiction Workforce Institute, and $7.5 million for community prevention. The funding follows insurance-law changes this year that require gambling-harm services to be covered like other addiction services.",
+      "url": "https://www.governor.ny.gov/news/governor-hochul-announces-more-55-million-support-problem-gambling-services-and-workforce"
+    }
+  ]
+}
