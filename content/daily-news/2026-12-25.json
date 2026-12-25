@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-25",
+  "title": "Addiction Daily Roundup",
+  "items": [
+    {
+      "headline": "GLP-1 drugs linked to fewer alcohol-related emergency visits than AUD medications, study finds",
+      "outlet": "JAMA Network Open",
+      "date": "Dec 23",
+      "summary": "Among 2,692 adults with alcohol use disorder and type 2 diabetes, starting a GLP-1 receptor agonist was associated with a lower 2-year risk of emergency visits or hospitalizations for acute effects of alcohol than starting an FDA-approved alcohol use disorder medication (risk ratio 0.65). The association was not statistically significant for alcohol-attributable diseases, and other second-line diabetes drugs showed a similar reduction. The authors said the findings were likely due to confounding by indication, so they do not show that GLP-1 drugs outperform approved alcohol use disorder medications.",
+      "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2858384"
+    },
+    {
+      "headline": "Review finds no clear gain in biologically verified abstinence from brief drug interventions",
+      "outlet": "Frontiers in Psychiatry",
+      "date": "Dec 23",
+      "summary": "A review of nine randomized trials, with 2,540 biologically verified outcomes, found no demonstrated improvement in abstinence after brief interventions of up to four sessions for people identified by drug screening (risk ratio 1.26, 95% CI 0.92 to 1.73). The authors rated the evidence very low certainty and said dropping one small trial made the pooled estimate statistically significant. They said a single brief intervention should not be expected to produce sustained abstinence in these populations.",
+      "url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.1957644/full"
+    },
+    {
+      "headline": "AAAP releases clinical guidance for treating people who use kratom and mitragynine derivatives",
+      "outlet": "American Academy of Addiction Psychiatry",
+      "date": "Dec 22",
+      "summary": "The American Academy of Addiction Psychiatry released guidance to help clinicians assess and treat patients who use botanical kratom, concentrated extracts, 7-OH products and semisynthetic derivatives such as MGPI, MGM-15 and MGM-16. It covers potency differences, adverse effects, withdrawal, drug interactions, limits of conventional drug screening, and the possible role of medications for opioid use disorder. AAAP said clinicians are seeing more harms from these products while research has lagged the commercial market.",
+      "url": "https://www.aaap.org/aaap-releases-new-clinical-guidance-for-treating-individuals-using-kratom-and-mitragynine-derivatives/"
+    },
+    {
+      "headline": "Farm Bill signed with a hemp negligence clause that appears to reverse the protection growers sought",
+      "outlet": "Marijuana Moment",
+      "date": "Dec 23",
+      "summary": "President Donald Trump signed the Farm Bill on December 23, after Senate passage of 88-9 and House passage of 376-43. The bill was meant to shield crops testing at no more than 1 percent total THC, but the signed text applies that negligence language to crops with \"not more than 1 percent\" total THC, including legal hemp at or below 0.3 percent. The Hemp Feed Coalition said it will seek a technical correction, which would now require separate legislation, and that the legal hemp limit remains 0.3 percent total THC.",
+      "url": "https://www.marijuanamoment.net/trump-signs-farm-bill-changing-hemp-crop-rules-as-industry-group-pledges-to-push-congress-for-technical-fix-to-drafting-error/"
+    },
+    {
+      "headline": "New Mexico lawmakers ask the Justice Department to investigate DEA fentanyl seizures that were not made",
+      "outlet": "Albuquerque Journal",
+      "date": "Dec 23",
+      "summary": "Senator Ben Ray Luján and Representative Melanie Stansbury asked Attorney General Todd Blanche to investigate allegations that federal personnel in Albuquerque monitored, but did not seize, large fentanyl shipments between 2023 and 2025 while building larger cases. The request follows House Oversight interviews with three current and former DEA whistleblowers on December 9 to 11, and asks for a written response by January 15. The article says no one has publicly tied the unseized shipments to specific deaths, while the lawmakers said the fentanyl caused profound harm.",
+      "url": "https://www.abqjournal.com/news/nm-congressional-leaders-appeal-to-doj-for-fentanyl-walking-inquiry/3186586"
+    }
+  ]
+}
