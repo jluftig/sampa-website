@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-29",
+  "title": "Addiction Daily Roundup",
+  "items": [
+    {
+      "headline": "Study: 41.6% of patients who stopped long-term prescription opioids received another opioid within 6 months",
+      "outlet": "PubMed",
+      "date": "Dec 28",
+      "summary": "A JAMA Internal Medicine study of more than 9.5 million U.S. patients who stopped long-term prescription opioids for at least 90 days found that 41.6% received another opioid prescription within 6 months. The share who restarted long-term therapy within 6 months rose from 15.2% in 2012 to 22.0% in 2023. The findings suggest stopping long-term opioids often does not last, so clinicians need a clearer view of when restarting is appropriate.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43245229/"
+    },
+    {
+      "headline": "Federal drug prosecutions in West Virginia fell by about a third, Reuters review finds",
+      "outlet": "Reuters",
+      "date": "Dec 29",
+      "summary": "A Reuters review of federal court records found that drug prosecutions in West Virginia, the state hit hardest by fentanyl and methamphetamine deaths, fell by about a third since the start of the Trump administration. Prosecutors there are filing about 20 cases a month, down from roughly 30 in the previous four years. Former officials tied most of the decline to resignations and a shift toward immigration enforcement, while the Justice Department said overdose deaths have fallen.",
+      "url": "https://www.reuters.com/legal/government/us-drug-prosecutions-fall-sharply-state-hit-hardest-by-fentanyl-meth-2026-12-29/"
+    },
+    {
+      "headline": "Maryland judge strikes Medicaid work-rule limits that narrowed exemptions for substance use disorders",
+      "outlet": "Democracy Forward",
+      "date": "Dec 28",
+      "summary": "A federal court in Maryland struck down four provisions of a Medicaid work-requirements rule that plaintiffs said threatened coverage for people with disabilities, chronic conditions and substance use disorders. One provision removed people with a substance use disorder who had been in recovery for five or more years from the medically frail exclusion. The ruling comes days before the work requirements are scheduled to take effect on January 1, 2027, though those requirements remain in place.",
+      "url": "https://democracyforward.org/news/press-releases/federal-court-blocks-backdoor-medicaid-work-requirements-for-people-with-disabilities-and-chronic-conditions/"
+    },
+    {
+      "headline": "Massachusetts deal would ease veterans' medical cannabis access and add opioid use disorder",
+      "outlet": "Marijuana Moment",
+      "date": "Dec 29",
+      "summary": "Massachusetts House and Senate negotiators agreed on a supplemental budget bill that would let military veterans get medical marijuana using Veterans Administration documentation of a debilitating condition, without a clinician's written certification. The compromise would also add post-traumatic stress disorder, chronic pain and opioid use disorder as qualifying conditions, but it still needs final approval from both chambers and the governor. Listing opioid use disorder could matter for veterans whose eligibility would rest on a VA diagnosis.",
+      "url": "https://www.marijuanamoment.net/massachusetts-lawmakers-reach-deal-on-bill-to-let-military-veterans-get-medical-marijuana-without-a-doctors-recommendation-and-add-new-qualifying-conditions/"
+    },
+    {
+      "headline": "Study finds protein differences inside brain cells of people with alcohol use disorder",
+      "outlet": "Karolinska Institutet",
+      "date": "Dec 29",
+      "summary": "Researchers at Karolinska Institutet, Lund University and Columbia University mapped proteins in postmortem samples from the anterior insula, a region linked to alcohol cravings and relapse. Samples from 24 people, half with alcohol use disorder, showed differences in proteins tied to RNA processing, protein production and cellular energy, published in PNAS on December 28. The researchers said the snapshot cannot show whether those changes contribute to the disorder or result from alcohol use.",
+      "url": "https://news.ki.se/brain-proteins-provide-new-clues-about-alcohol-use-disorder"
+    }
+  ]
+}
