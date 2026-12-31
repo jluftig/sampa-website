@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-31",
+  "title": "Addiction Daily Roundup",
+  "items": [
+    {
+      "headline": "President signs Tyler's Law, directing HHS to study fentanyl testing in emergency departments",
+      "outlet": "Rep. Ted Lieu",
+      "date": "Dec 30",
+      "summary": "President Donald Trump signed Tyler's Law on December 30, a bipartisan bill named for Tyler Shamash, who died after an emergency department did not test him for fentanyl. The law directs the Department of Health and Human Services to study how often emergency departments test overdose patients for fentanyl, and at what cost, benefit and risk, then issue guidance on whether those departments should test routinely. Because the law calls for a study and guidance rather than a testing mandate, emergency clinicians will want to watch what HHS recommends.",
+      "url": "https://lieu.house.gov/media-center/press-releases/rep-lieus-bill-prevent-fentanyl-overdoses-signed-law"
+    },
+    {
+      "headline": "Colorado's tougher fentanyl penalties take effect Jan. 1, raising treatment-access concerns",
+      "outlet": "KKTV",
+      "date": "Dec 30",
+      "summary": "Colorado will increase criminal penalties for fentanyl possession and distribution starting Friday, January 1, after about 53% of voters approved Proposition 132 in November. Unlawful possession of any amount becomes a felony and illegal distribution carries a mandatory prison sentence of eight to 32 years, while some possession cases involving one gram or less can be reduced to a misdemeanor after court-ordered treatment. An addiction treatment leader in Colorado Springs warned that felony penalties for possession could discourage people from seeking help and add responsibilities for providers without new funding.",
+      "url": "https://www.kktv.com/news/local-news/tougher-fentanyl-penalties-take-effect-jan-1-in-colorado-raising-concerns-over-addiction-treatment"
+    },
+    {
+      "headline": "Maryland awards $16.7 million in opioid settlement grants to 31 nonprofit programs",
+      "outlet": "WGMD",
+      "date": "Dec 30",
+      "summary": "Maryland is awarding $16.7 million in opioid settlement grants to 31 nonprofit programs that support addiction treatment, recovery and services for people at higher risk across 18 jurisdictions. Organizations could apply for up to $1 million for projects lasting up to two years, including continued treatment for people leaving jail and support for pregnant and parenting women in recovery. The awards are the second and largest competitive round from the state's discretionary abatement fund, announced as Maryland reported 1,422 overdose deaths in 2025, down 20% from the year before.",
+      "url": "https://www.wgmd.com/maryland-announces-16-7-million-in-competitive-grant-awards-using-prescription-opioid-settlement-funds/"
+    },
+    {
+      "headline": "Switching to buprenorphine linked to slightly lower pain scores in veterans on long-term opioids",
+      "outlet": "Patient Care Online",
+      "date": "Dec 30",
+      "summary": "A December 30 report described a JAMA Network Open study of 3,746 veterans receiving long-term opioids who were at increased risk of opioid-related harm. At 12 to 18 months, switching to buprenorphine was associated with a 0.54-point greater reduction in pain scores than continuing full-agonist opioids, and tapering was associated with a 0.24-point greater reduction. The investigators said the improvements were smaller than thresholds often considered clinically meaningful, so the findings support considering a switch without showing a large pain benefit.",
+      "url": "https://www.patientcareonline.com/view/switch-to-buprenorphine-linked-to-lower-pain-scores-in-veterans-receiving-long-term-opioids"
+    },
+    {
+      "headline": "Delaying addiction treatment until the new year can mean losing health coverage",
+      "outlet": "Georgia Public Broadcasting",
+      "date": "Dec 30",
+      "summary": "Georgia Public Broadcasting reported that treatment programs often see more people seeking help for substance use disorder after New Year's Day, but insurance changes can make care harder to start. Bethany Harrelson, director of operations at Hope Harbor Wellness, said many plans reset on January 1, and some people lose coverage or face a new deductible. Waiting until after the holiday can therefore delay treatment at the point when people are ready to begin.",
+      "url": "https://www.gpb.org/news/2026/12/30/delaying-addiction-treatment-until-the-new-year-can-mean-losing-health-coverage"
+    }
+  ]
+}
