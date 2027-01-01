@@ -1,0 +1,41 @@
+{
+  "date": "2027-01-01",
+  "title": "Addiction Daily Roundup",
+  "items": [
+    {
+      "headline": "Iowa statewide consultation line helped more than 50 providers in its first five months",
+      "outlet": "KCCI",
+      "date": "Dec 31",
+      "summary": "The Iowa Poison Control Center launched I-BEACON in July to give clinicians 24-hour access to University of Iowa addiction medicine specialists, and the program helped more than 50 providers and their patients in its first five months. Funded by opioid settlement money, it aims to help emergency departments, primary care providers and treatment programs expand access to medication for opioid use disorder. Such consultation services can support PAs and other clinicians who are hesitant to start buprenorphine, particularly in underserved areas.",
+      "url": "https://www.kcci.com/article/new-statewide-program-expanding-access-to-opioid-treatment-sees-early-success/74816959"
+    },
+    {
+      "headline": "Iowa attorney general awards more than $6.3 million in opioid settlement grants",
+      "outlet": "Iowa Attorney General",
+      "date": "Dec 31",
+      "summary": "Iowa Attorney General Brenna Bird announced more than $6.3 million in new opioid grants on December 31, including $2 million to establish a 170-bed treatment facility in Cedar Falls. Other awards support outpatient, residential and recovery services, along with training for law enforcement. The funding is intended to expand treatment access, a relevant consideration for providers referring patients to care in Iowa.",
+      "url": "https://www.iowaattorneygeneral.gov/newsroom/attorney-general-brenna-bird-announces-over-6-million-in-awards-in-new-wave-of-opioid-grant-funding"
+    },
+    {
+      "headline": "Toronto issues drug alert after six suspected overdose deaths in six days",
+      "outlet": "CTV News",
+      "date": "Dec 31",
+      "summary": "Toronto Public Health warned residents after six suspected overdose deaths occurred between December 25 and December 30, compared with an average of two deaths per six-day period over the previous 12 weeks. All expected fentanyl samples collected by Toronto's drug checking service from December 12 to 25 contained at least one high-potency opioid, and 98% also contained another central nervous system or respiratory depressant. For emergency clinicians, this mix of substances reinforces the need for continued monitoring, because naloxone does not reverse the effects of benzodiazepines or tranquilizers.",
+      "url": "https://www.ctvnews.ca/toronto/article/health-unit-warns-of-toxic-drug-supply-after-6-die-of-a-suspected-od-in-toronto-in-6-days/"
+    },
+    {
+      "headline": "UK begins generational ban on tobacco sales to anyone born after 2008",
+      "outlet": "UK Department of Health and Social Care",
+      "date": "Jan 1",
+      "summary": "A UK law took effect on January 1 making it illegal to sell tobacco products, herbal smoking products or cigarette papers to anyone born on or after January 1, 2009. The restriction applies in stores and online and will continue to apply to those people as they age. The change gives clinicians and public health leaders an opportunity to observe whether progressively restricting tobacco sales reduces nicotine addiction among younger generations.",
+      "url": "https://www.gov.uk/government/news/historic-day-in-fight-against-harms-of-smoking"
+    },
+    {
+      "headline": "New cannabis and hemp laws take effect in more than a dozen states",
+      "outlet": "Marijuana Moment",
+      "date": "Jan 1",
+      "summary": "Marijuana or hemp policy changes tied to January 1 are taking effect in more than a dozen states. Washington hospitals, nursing homes and hospice facilities must now allow terminally ill patients to use medical cannabis on their premises, excluding smoking and vaping, while Iowa has dropped its residency requirement for registering as a medical cannabis patient. Clinicians who discuss cannabis with patients may need to account for these state-specific changes in access and care settings.",
+      "url": "https://www.marijuanamoment.net/new-marijuana-and-hemp-laws-take-effect-in-more-than-a-dozen-states-with-start-of-new-year-impacting-patients-consumers-businesses-and-people-with-convictions/"
+    }
+  ]
+}
